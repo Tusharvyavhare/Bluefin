@@ -8,7 +8,7 @@
 
 ```
 <title>Bluefin | Dashboard</title>
-
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
@@ -696,8 +696,7 @@
 
         <h3>Platform Overview</h3>
 
-        <span>Live database statistics will appear here</span>
-
+        <span id="statsStatus">Connecting to database...</span>
     </div>
 
 
@@ -800,10 +799,8 @@
             </div>
 
             <div class="chart-container">
-
-                <div class="chart-empty">
-                    Species analytics will load from the database.
-                </div>
+            <canvas id="speciesChart"></canvas>
+        </div>
 
             </div>
 
@@ -943,7 +940,9 @@
 
 \<!-- JAVASCRIPT -->
 
-\<script>  // ==========================================
+\<script> 
+
+// ==========================================
 // 1. DISPLAY CURRENT DATE
 // ==========================================
 
@@ -991,10 +990,9 @@ function clearAuthData() {
 function displayUser(user) {
 
     if (!user) {
-        throw new Error("User information not found in API response.");
+        throw new Error("User information not found.");
     }
 
-    // Handle different possible field names
     const fullName =
         user.full_name ||
         user.name ||
@@ -1008,21 +1006,17 @@ function displayUser(user) {
         throw new Error("User full name is missing.");
     }
 
-    // Update sidebar profile
     document.getElementById("userName").textContent = fullName;
 
     document.getElementById("userEmail").textContent =
         email || "Email not available";
 
-    // Update welcome message
     document.getElementById("welcomeName").textContent =
         fullName.trim().split(" ")[0];
 
-    // Update avatar
     document.getElementById("userAvatar").textContent =
         fullName.trim().charAt(0).toUpperCase();
 
-    // Store current user's information
     const userData = JSON.stringify(user);
 
     if (localStorage.getItem("bluefin_access_token")) {
@@ -1039,14 +1033,210 @@ function displayUser(user) {
 
 
 // ==========================================
-// 5. VERIFY USER AUTHENTICATION
+// 5. LOAD DASHBOARD STATISTICS
+// ==========================================
+
+async function loadDashboardStats(token) {
+
+    const statusElement =
+        document.getElementById("statsStatus");
+
+    try {
+
+        statusElement.textContent = "Loading database statistics...";
+
+        const response = await fetch(
+            "/api/v1/dashboard/stats",
+            {
+                method: "GET",
+                headers: {
+                    "Authorization": `Bearer ${token}`,
+                    "Content-Type": "application/json"
+                }
+            }
+        );
+
+        if (response.status === 401 || response.status === 403) {
+
+            throw new Error(
+                "Authentication failed. Please log in again."
+            );
+
+        }
+
+        if (!response.ok) {
+
+            throw new Error(
+                `Dashboard API failed: ${response.status}`
+            );
+
+        }
+
+        const data = await response.json();
+
+        console.log("Dashboard statistics:", data);
+
+        const stats = data.statistics;
+
+        if (!stats) {
+            throw new Error("Statistics data not found in API response.");
+        }
+
+        // Update all four statistic cards
+
+        document.getElementById("totalObservations").textContent =
+            Number(stats.total_observations).toLocaleString("en-IN");
+
+        document.getElementById("totalSpecies").textContent =
+            Number(stats.total_species).toLocaleString("en-IN");
+
+        document.getElementById("totalLocations").textContent =
+            Number(stats.total_locations).toLocaleString("en-IN");
+
+        document.getElementById("totalEnvironmental").textContent =
+            Number(stats.total_environmental_records).toLocaleString("en-IN");
+
+        statusElement.textContent =
+            "● Connected to live database";
+
+        console.log("Bluefin dashboard statistics loaded successfully.");
+
+    }
+
+    catch (error) {
+
+        console.error("Dashboard Statistics Error:", error);
+
+        statusElement.textContent = "Unable to load statistics";
+
+        document.getElementById("totalObservations").textContent = "--";
+        document.getElementById("totalSpecies").textContent = "--";
+        document.getElementById("totalLocations").textContent = "--";
+        document.getElementById("totalEnvironmental").textContent = "--";
+
+    }
+
+}
+
+// ==========================================
+// LOAD SPECIES ANALYTICS CHART
+// ==========================================
+
+async function loadSpeciesAnalytics(token) {
+
+    try {
+
+        const response = await fetch(
+            "/api/v1/dashboard/species-analytics",
+            {
+                method: "GET",
+                headers: {
+                    "Authorization": `Bearer ${token}`,
+                    "Content-Type": "application/json"
+                }
+            }
+        );
+
+        if (!response.ok) {
+            throw new Error(
+                `Species API failed: ${response.status}`
+            );
+        }
+
+        const data = await response.json();
+
+        console.log("Species analytics:", data);
+
+        const species = data.species;
+
+        if (!species || species.length === 0) {
+            throw new Error("No species data available.");
+        }
+
+        const labels = species.map(
+            item => item.species_name
+        );
+
+        const values = species.map(
+            item => item.observation_count
+        );
+
+        const ctx = document
+            .getElementById("speciesChart")
+            .getContext("2d");
+
+        new Chart(ctx, {
+
+            type: "bar",
+
+            data: {
+                labels: labels,
+
+                datasets: [{
+                    label: "Fish Observations",
+                    data: values,
+                    backgroundColor: [
+                        "#14b8a6",
+                        "#2563eb",
+                        "#f59e0b"
+                    ],
+                    borderRadius: 7,
+                    barThickness: 28
+                }]
+            },
+
+            options: {
+
+                indexAxis: "y",
+
+                responsive: true,
+
+                maintainAspectRatio: false,
+
+                plugins: {
+                    legend: {
+                        display: false
+                    }
+                },
+
+                scales: {
+                    x: {
+                        beginAtZero: true,
+                        ticks: {
+                            precision: 0
+                        }
+                    },
+                    y: {
+                        grid: {
+                            display: false
+                        }
+                    }
+                }
+
+            }
+
+        });
+
+    }
+
+    catch (error) {
+
+        console.error("Species Analytics Error:", error);
+
+        document.getElementById("speciesChart").parentElement.innerHTML =
+            '<div class="chart-empty">Unable to load species analytics.</div>';
+
+    }
+
+}
+// ==========================================
+// 6. VERIFY USER AUTHENTICATION
 // ==========================================
 
 async function verifyUser() {
 
     const token = getToken();
 
-    // Check whether token exists
     if (!token) {
 
         clearAuthData();
@@ -1070,8 +1260,6 @@ async function verifyUser() {
 
         });
 
-
-        // Handle invalid or expired token
         if (response.status === 401 || response.status === 403) {
 
             clearAuthData();
@@ -1082,7 +1270,6 @@ async function verifyUser() {
 
         }
 
-
         if (!response.ok) {
 
             throw new Error(
@@ -1091,21 +1278,11 @@ async function verifyUser() {
 
         }
 
-
-        // Read API response
         const data = await response.json();
 
         console.log("Complete API response:", data);
 
-
-        // ==========================================
-        // 6. EXTRACT USER INFORMATION
-        // ==========================================
-
         let user = null;
-
-        // Response format 1:
-        // { "user": { "full_name": "...", "email": "..." } }
 
         if (data.user) {
 
@@ -1113,17 +1290,11 @@ async function verifyUser() {
 
         }
 
-        // Response format 2:
-        // { "data": { "user": { ... } } }
-
         else if (data.data && data.data.user) {
 
             user = data.data.user;
 
         }
-
-        // Response format 3:
-        // { "full_name": "...", "email": "..." }
 
         else if (data.full_name || data.name) {
 
@@ -1131,23 +1302,13 @@ async function verifyUser() {
 
         }
 
-        // Response format 4:
-        // { "data": { "full_name": "...", "email": "..." } }
-
         else if (data.data && data.data.full_name) {
 
             user = data.data;
 
         }
 
-
-        // ==========================================
-        // 7. UPDATE DASHBOARD PROFILE
-        // ==========================================
-
         if (!user) {
-
-            console.error("Unexpected API response:", data);
 
             throw new Error(
                 "Unable to find user information in API response."
@@ -1155,9 +1316,16 @@ async function verifyUser() {
 
         }
 
+        // Display user information
+
         displayUser(user);
 
         console.log("Bluefin user authenticated:", user);
+
+        // Load statistics after successful authentication
+
+        await loadDashboardStats(token);
+        await loadSpeciesAnalytics(token);
 
     }
 
@@ -1180,7 +1348,7 @@ async function verifyUser() {
 
 
 // ==========================================
-// 8. LOGOUT
+// 7. LOGOUT
 // ==========================================
 
 document.getElementById("logoutButton").addEventListener(
@@ -1198,7 +1366,7 @@ document.getElementById("logoutButton").addEventListener(
 
 
 // ==========================================
-// 9. SIDEBAR ACTIVE STATE
+// 8. SIDEBAR ACTIVE STATE
 // ==========================================
 
 document.querySelectorAll(".nav-item").forEach(item => {
@@ -1223,7 +1391,7 @@ document.querySelectorAll(".nav-item").forEach(item => {
 
 
 // ==========================================
-// 10. START DASHBOARD
+// 9. START DASHBOARD
 // ==========================================
 
 verifyUser();
