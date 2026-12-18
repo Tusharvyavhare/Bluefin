@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>BLUEFIN – Create Account</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --aqua: #38e0c8;
+    --sky: #2bb4e0;
+    --coral: #ff6b5b;
+    --deep: #052033;
+    --trench: #020e17;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Figtree", sans-serif;
+    color: white;
+    background: linear-gradient(
+        180deg,
+        #0f6a86,
+        #0a4a68 30%,
+        var(--deep) 70%,
+        var(--trench)
+    );
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* Background rays */
+
+.rays {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+
+    background: repeating-linear-gradient(
+        105deg,
+        rgba(255,255,255,.07) 0 40px,
+        transparent 40px 140px
+    );
+
+    animation: sway 14s ease-in-out infinite alternate;
+}
+
+@keyframes sway {
+    to {
+        transform: translateX(50px);
+    }
+}
+
+/* Brand */
+
+.brand {
+    position: absolute;
+    top: 30px;
+    left: 40px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    font: 700 1.5rem "Bricolage Grotesque";
+    z-index: 2;
+}
+
+.brand svg {
+    width: 36px;
+    height: 36px;
+}
+
+/* Fish animations */
+
+.fish {
+    position: fixed;
+    left: -150px;
+    animation: swim linear infinite;
+    pointer-events: none;
+}
+
+.fish svg {
+    width: 100%;
+    animation: bob 3s ease-in-out infinite alternate;
+}
+
+.f1 {
+    top: 18%;
+    width: 75px;
+    animation-duration: 30s;
+}
+
+.f2 {
+    top: 75%;
+    width: 110px;
+    animation-duration: 42s;
+    animation-delay: -12s;
+}
+
+@keyframes swim {
+    to {
+        transform: translateX(calc(100vw + 300px));
+    }
+}
+
+@keyframes bob {
+    to {
+        transform: translateY(14px);
+    }
+}
+
+/* Signup layout */
+
+.stage {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 100px 20px 35px;
+
+    position: relative;
+    z-index: 1;
+}
+
+/* Signup card */
+
+.card {
+    width: 100%;
+    max-width: 440px;
+
+    padding: 34px;
+
+    border-radius: 22px;
+
+    background: rgba(255,255,255,.09);
+    border: 1px solid rgba(255,255,255,.22);
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    box-shadow:
+        0 30px 80px rgba(2,14,23,.55),
+        inset 0 1px 0 rgba(255,255,255,.25);
+}
+
+.card h1 {
+    font: 700 2rem "Bricolage Grotesque";
+}
+
+.hint {
+    color: #bcd8e0;
+    margin: 7px 0 25px;
+}
+
+/* Input fields */
+
+.field {
+    margin-bottom: 17px;
+    position: relative;
+}
+
+label {
+    display: block;
+    font-size: .9rem;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+input {
+    width: 100%;
+    padding: 13px 14px;
+
+    font: inherit;
+    color: white;
+
+    background: rgba(2,14,23,.35);
+    border: 1.5px solid rgba(255,255,255,.2);
+    border-radius: 12px;
+
+    transition: .2s;
+}
+
+input::placeholder {
+    color: #86a9b5;
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--aqua);
+    box-shadow: 0 0 0 4px rgba(56,224,200,.22);
+}
+
+.password-toggle {
+    position: absolute;
+    right: 12px;
+    top: 36px;
+
+    background: none;
+    border: none;
+
+    color: var(--aqua);
+    cursor: pointer;
+    font: inherit;
+    font-size: .85rem;
+}
+
+/* Terms */
+
+.terms {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+
+    margin: 18px 0 22px;
+
+    color: #cfe8ee;
+    font-size: .85rem;
+    line-height: 1.5;
+}
+
+.terms input {
+    width: auto;
+    margin-top: 3px;
+    accent-color: var(--aqua);
+}
+
+/* Button */
+
+button.submit {
+    width: 100%;
+    padding: 14px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: linear-gradient(
+        135deg,
+        var(--aqua),
+        var(--sky)
+    );
+
+    color: #03202e;
+
+    font: 700 1rem "Figtree";
+    cursor: pointer;
+
+    transition: .2s;
+}
+
+button.submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 26px rgba(56,224,200,.35);
+}
+
+button.submit:disabled {
+    opacity: .65;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Messages */
+
+.msg {
+    min-height: 20px;
+    margin-top: 14px;
+    font-size: .9rem;
+    color: #ffb1a8;
+    line-height: 1.5;
+}
+
+.msg.ok {
+    color: var(--aqua);
+}
+
+/* Footer */
+
+.footer {
+    margin-top: 20px;
+    text-align: center;
+    color: #bcd8e0;
+    font-size: .9rem;
+}
+
+.footer a {
+    color: var(--aqua);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+
+@media(max-width:480px) {
+    .brand {
+        left: 20px;
+        top: 20px;
+    }
+
+    .card {
+        padding: 25px 20px;
+    }
+
+    .stage {
+        padding-top: 90px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="rays"></div>
+
+<!-- Brand -->
+
+<div class="brand">
+
+    <svg viewBox="0 0 64 64" fill="none">
+        <circle cx="32" cy="32" r="29"
+                stroke="#38e0c8" stroke-width="3"/>
+
+        <path d="M12 32c9-11 19-11 27 0-8 11-18 11-27 0Zm27 0 13-9v18l-13-9Z"
+              fill="#38e0c8"/>
+    </svg>
+
+    BLUEFIN
+
+</div>
+
+<!-- Swimming fish -->
+
+<div class="fish f1">
+    <svg viewBox="0 0 120 60">
+        <path d="M8 30C28 6 60 6 82 30 60 54 28 54 8 30Zm74 0 30-20v40L82 30Z"
+              fill="#ffb347"/>
+        <circle cx="26" cy="27" r="3" fill="#020e17"/>
+    </svg>
+</div>
+
+<div class="fish f2">
+    <svg viewBox="0 0 120 60">
+        <path d="M8 30C28 6 60 6 82 30 60 54 28 54 8 30Zm74 0 30-20v40L82 30Z"
+              fill="#38e0c8" opacity=".7"/>
+        <circle cx="26" cy="27" r="3" fill="#020e17"/>
+    </svg>
+</div>
+
+
+<!-- Signup form -->
+
+<div class="stage">
+
+    <main class="card">
+
+        <h1>Create Account</h1>
+
+        <p class="hint">
+            Join Bluefin and explore the underwater world.
+        </p>
+
+        <form id="signupForm" novalidate>
+
+            <!-- Full name -->
+
+            <div class="field">
+
+                <label for="fullName">
+                    Full Name
+                </label>
+
+                <input
+                    type="text"
+                    id="fullName"
+                    placeholder="Enter your full name"
+                    autocomplete="name"
+                    minlength="2"
+                    maxlength="100"
+                    required
+                >
+
+            </div>
+
+
+            <!-- Email -->
+
+            <div class="field">
+
+                <label for="email">
+                    Email Address
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                >
+
+            </div>
+
+
+            <!-- Password -->
+
+            <div class="field">
+
+                <label for="password">
+                    Create Password
+                </label>
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Minimum 8 characters"
+                    autocomplete="new-password"
+                    minlength="8"
+                    maxlength="72"
+                    required
+                >
+
+                <button
+                    type="button"
+                    class="password-toggle"
+                    data-target="password"
+                >
+                    Show
+                </button>
+
+            </div>
+
+
+            <!-- Confirm password -->
+
+            <div class="field">
+
+                <label for="confirmPassword">
+                    Confirm Password
+                </label>
+
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    placeholder="Re-enter your password"
+                    autocomplete="new-password"
+                    required
+                >
+
+                <button
+                    type="button"
+                    class="password-toggle"
+                    data-target="confirmPassword"
+                >
+                    Show
+                </button>
+
+            </div>
+
+
+            <!-- Terms -->
+
+            <label class="terms">
+
+                <input
+                    type="checkbox"
+                    id="terms"
+                >
+
+                <span>
+                    I agree to the Bluefin terms and conditions.
+                </span>
+
+            </label>
+
+
+            <!-- Submit -->
+
+            <button
+                type="submit"
+                class="submit"
+                id="submitButton"
+            >
+                Create Account
+            </button>
+
+            <p
+                class="msg"
+                id="msg"
+                role="alert"
+                aria-live="polite"
+            ></p>
+
+        </form>
+
+
+        <!-- Login link -->
+
+        <div class="footer">
+
+            Already have an account?
+
+            <a href="/">
+                Log in
+            </a>
+
+        </div>
+
+    </main>
+
+</div>
+
+
+<script>
+
+/* --------------------------------
+   PASSWORD VISIBILITY
+-------------------------------- */
+
+document.querySelectorAll(".password-toggle").forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        const input = document.getElementById(
+            button.dataset.target
+        );
+
+        const show = input.type === "password";
+
+        input.type = show ? "text" : "password";
+
+        button.textContent = show ? "Hide" : "Show";
+
+    });
+
+});
+
+
+/* --------------------------------
+   REGISTRATION FORM
+-------------------------------- */
+
+const signupForm = document.getElementById("signupForm");
+
+const fullName = document.getElementById("fullName");
+
+const email = document.getElementById("email");
+
+const password = document.getElementById("password");
+
+const confirmPassword = document.getElementById("confirmPassword");
+
+const terms = document.getElementById("terms");
+
+const msg = document.getElementById("msg");
+
+const submitButton = document.getElementById("submitButton");
+
+
+signupForm.addEventListener("submit", async event => {
+
+    event.preventDefault();
+
+    msg.className = "msg";
+    msg.textContent = "";
+
+    const nameValue = fullName.value.trim();
+
+    const emailValue = email.value.trim().toLowerCase();
+
+    const passwordValue = password.value;
+
+    const confirmValue = confirmPassword.value;
+
+
+    // Validate name
+
+    if (nameValue.length < 2) {
+
+        msg.textContent = "Please enter your full name.";
+
+        fullName.focus();
+
+        return;
+
+    }
+
+
+    // Validate email
+
+    if (!/^\S+@\S+\.\S+$/.test(emailValue)) {
+
+        msg.textContent = "Please enter a valid email address.";
+
+        email.focus();
+
+        return;
+
+    }
+
+
+    // Validate password
+
+    if (passwordValue.length < 8 || passwordValue.length > 72) {
+
+        msg.textContent =
+            "Password must contain 8 to 72 characters.";
+
+        password.focus();
+
+        return;
+
+    }
+
+
+    // Confirm password
+
+    if (passwordValue !== confirmValue) {
+
+        msg.textContent = "Passwords do not match.";
+
+        confirmPassword.focus();
+
+        return;
+
+    }
+
+
+    // Terms validation
+
+    if (!terms.checked) {
+
+        msg.textContent =
+            "Please accept the terms and conditions.";
+
+        terms.focus();
+
+        return;
+
+    }
+
+
+    // Disable button
+
+    submitButton.disabled = true;
+
+    submitButton.textContent = "Creating Account...";
+
+
+    try {
+
+        // Connect to Bluefin registration API
+
+        const response = await fetch(
+            "/api/v1/auth/register",
+            {
+                method: "POST",
+
+                headers: {
+                    "Content-Type": "application/json"
+                },
+
+                body: JSON.stringify({
+
+                    full_name: nameValue,
+
+                    email: emailValue,
+
+                    password: passwordValue
+
+                })
+
+            }
+        );
+
+
+        const data = await response.json();
+
+
+        // Handle backend errors
+
+        if (!response.ok) {
+
+            throw new Error(
+                data.detail || "Registration failed."
+            );
+
+        }
+
+
+        // Registration successful
+
+        msg.className = "msg ok";
+
+        msg.textContent =
+            "Account created successfully! Redirecting to login...";
+
+
+        console.log(
+            "Bluefin registration successful:",
+            data.user
+        );
+
+
+        // Redirect to login page
+
+        signupForm.reset();
+
+        setTimeout(() => {
+
+            window.location.href = "/";
+
+        }, 2000);
+
+
+    } catch (error) {
+
+        msg.className = "msg";
+
+        msg.textContent =
+            error.message || "Unable to connect to Bluefin server.";
+
+    } finally {
+
+        submitButton.disabled = false;
+
+        submitButton.textContent = "Create Account";
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>

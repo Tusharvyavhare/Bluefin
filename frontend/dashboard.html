@@ -1,0 +1,1232 @@
+\<!DOCTYPE html>
+
+\<html lang="en">
+
+\<head>
+&#x20;   \<meta charset="UTF-8">
+&#x20;   \<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+```
+<title>Bluefin | Dashboard</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+    :root {
+        --navy: #102a43;
+        --navy-light: #183b56;
+        --aqua: #14b8a6;
+        --aqua-light: #e6fffb;
+        --background: #f4f7fb;
+        --white: #ffffff;
+        --text: #243b53;
+        --muted: #829ab1;
+        --border: #e6edf3;
+    }
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Inter', sans-serif;
+        background: var(--background);
+        color: var(--text);
+    }
+
+    .layout {
+        display: flex;
+        min-height: 100vh;
+    }
+
+    /* SIDEBAR */
+
+    .sidebar {
+        width: 255px;
+        background: var(--navy);
+        color: white;
+        padding: 27px 18px;
+        position: fixed;
+        height: 100vh;
+        left: 0;
+        top: 0;
+        display: flex;
+        flex-direction: column;
+        z-index: 10;
+    }
+
+    .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 0 12px;
+        margin-bottom: 42px;
+    }
+
+    .brand-icon {
+        width: 42px;
+        height: 42px;
+        border-radius: 13px;
+        background: var(--aqua);
+        display: grid;
+        place-items: center;
+        font-size: 23px;
+    }
+
+    .brand h2 {
+        font-size: 23px;
+        letter-spacing: 1px;
+    }
+
+    .brand span {
+        color: #5eead4;
+    }
+
+    .menu-label {
+        font-size: 10px;
+        color: #829ab1;
+        letter-spacing: 1.5px;
+        font-weight: 700;
+        padding: 0 13px;
+        margin-bottom: 14px;
+    }
+
+    .nav-menu {
+        display: flex;
+        flex-direction: column;
+        gap: 7px;
+    }
+
+    .nav-item {
+        display: flex;
+        align-items: center;
+        gap: 13px;
+        padding: 13px 14px;
+        color: #bcccdc;
+        text-decoration: none;
+        border-radius: 9px;
+        font-size: 13px;
+        font-weight: 500;
+        transition: 0.2s;
+        cursor: pointer;
+    }
+
+    .nav-item:hover,
+    .nav-item.active {
+        background: var(--navy-light);
+        color: white;
+    }
+
+    .nav-item.active {
+        border-left: 3px solid var(--aqua);
+    }
+
+    .nav-icon {
+        font-size: 17px;
+        width: 20px;
+        text-align: center;
+    }
+
+    .sidebar-bottom {
+        margin-top: auto;
+    }
+
+    .sidebar-profile {
+        border-top: 1px solid #29465f;
+        padding: 20px 8px 0;
+        display: flex;
+        align-items: center;
+        gap: 11px;
+    }
+
+    .avatar {
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+        background: #d1fae5;
+        color: #047857;
+        display: grid;
+        place-items: center;
+        font-weight: 700;
+    }
+
+    .profile-info p {
+        font-size: 12px;
+        font-weight: 600;
+    }
+
+    .profile-info small {
+        color: #9fb3c8;
+        font-size: 10px;
+    }
+
+    /* MAIN CONTENT */
+
+    .main {
+        margin-left: 255px;
+        width: calc(100% - 255px);
+        padding: 28px 35px;
+    }
+
+    .topbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 34px;
+    }
+
+    .breadcrumb {
+        font-size: 12px;
+        color: var(--muted);
+        margin-bottom: 7px;
+    }
+
+    .breadcrumb span {
+        color: var(--aqua);
+        font-weight: 600;
+    }
+
+    .topbar h2 {
+        font-size: 23px;
+        color: var(--navy);
+    }
+
+    .top-actions {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .date-label {
+        background: white;
+        border: 1px solid var(--border);
+        padding: 11px 15px;
+        border-radius: 9px;
+        font-size: 12px;
+        color: var(--muted);
+    }
+
+    .notification {
+        width: 40px;
+        height: 40px;
+        background: white;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        display: grid;
+        place-items: center;
+        font-size: 17px;
+    }
+
+    /* WELCOME */
+
+    .welcome {
+        background: linear-gradient(110deg, #102a43, #126e75);
+        border-radius: 16px;
+        padding: 27px 30px;
+        color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 27px;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .welcome::after {
+        content: "🐟";
+        position: absolute;
+        right: 110px;
+        top: -28px;
+        font-size: 125px;
+        opacity: 0.10;
+        transform: rotate(-15deg);
+    }
+
+    .welcome h1 {
+        font-size: 23px;
+        margin-bottom: 9px;
+    }
+
+    .welcome p {
+        color: #c7e8e9;
+        font-size: 13px;
+    }
+
+    .welcome-badge {
+        background: rgba(255,255,255,0.13);
+        border: 1px solid rgba(255,255,255,0.2);
+        padding: 11px 16px;
+        border-radius: 9px;
+        font-size: 11px;
+        position: relative;
+        z-index: 1;
+    }
+
+    /* SECTION */
+
+    .section-heading {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 26px 0 17px;
+    }
+
+    .section-heading h3 {
+        font-size: 16px;
+        color: var(--navy);
+    }
+
+    .section-heading span {
+        color: var(--muted);
+        font-size: 11px;
+    }
+
+    /* STATISTICS */
+
+    .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 17px;
+    }
+
+    .stat-card {
+        background: white;
+        padding: 20px;
+        border-radius: 13px;
+        border: 1px solid var(--border);
+        box-shadow: 0 3px 12px rgba(16,42,67,0.025);
+    }
+
+    .stat-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+
+    .stat-icon {
+        width: 40px;
+        height: 40px;
+        border-radius: 11px;
+        display: grid;
+        place-items: center;
+        font-size: 19px;
+    }
+
+    .icon-blue {
+        background: #e8f2ff;
+    }
+
+    .icon-green {
+        background: #e6fffa;
+    }
+
+    .icon-orange {
+        background: #fff4e6;
+    }
+
+    .icon-purple {
+        background: #f2eaff;
+    }
+
+    .stat-card h2 {
+        font-size: 25px;
+        color: var(--navy);
+        margin-bottom: 6px;
+    }
+
+    .stat-card p {
+        font-size: 11px;
+        color: var(--muted);
+    }
+
+    .stat-status {
+        font-size: 10px;
+        color: #0d9488;
+        background: #e6fffa;
+        padding: 6px 8px;
+        border-radius: 20px;
+    }
+
+    /* CONTENT GRID */
+
+    .content-grid {
+        display: grid;
+        grid-template-columns: 1.6fr 1fr;
+        gap: 18px;
+        margin-top: 20px;
+    }
+
+    .panel {
+        background: white;
+        border: 1px solid var(--border);
+        border-radius: 13px;
+        padding: 21px;
+        min-width: 0;
+    }
+
+    .panel-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 19px;
+        gap: 10px;
+    }
+
+    .panel-header h3 {
+        color: var(--navy);
+        font-size: 14px;
+    }
+
+    .panel-header span {
+        font-size: 11px;
+        color: var(--muted);
+    }
+
+    /* GLOBAL FISH MAP */
+
+    .map-container {
+        width: 100%;
+        height: 450px;
+        overflow: hidden;
+        border-radius: 10px;
+        background: #eaf1f5;
+        border: 1px solid var(--border);
+    }
+
+    .map-container iframe {
+        width: 100%;
+        height: 100%;
+        border: none;
+        display: block;
+    }
+
+    /* CHART */
+
+    .chart-container {
+        height: 250px;
+        position: relative;
+    }
+
+    .chart-empty {
+        height: 100%;
+        display: grid;
+        place-items: center;
+        color: var(--muted);
+        font-size: 12px;
+        text-align: center;
+    }
+
+    /* ENVIRONMENT */
+
+    .environment-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .environment-card {
+        background: #f7fafc;
+        padding: 17px;
+        border-radius: 10px;
+        border: 1px solid var(--border);
+    }
+
+    .environment-card .env-icon {
+        font-size: 21px;
+        margin-bottom: 12px;
+    }
+
+    .environment-card h4 {
+        font-size: 13px;
+        color: var(--navy);
+        margin-bottom: 6px;
+    }
+
+    .environment-card p {
+        font-size: 11px;
+        color: var(--muted);
+    }
+
+    /* RECENT ACTIVITY */
+
+    .activity-empty {
+        text-align: center;
+        padding: 38px 10px;
+        color: var(--muted);
+        font-size: 12px;
+    }
+
+    .activity-empty div {
+        font-size: 30px;
+        margin-bottom: 12px;
+    }
+
+    .footer {
+        text-align: center;
+        padding: 30px 0 10px;
+        font-size: 10px;
+        color: var(--muted);
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width: 1100px) {
+        .stats-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .content-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    @media(max-width: 700px) {
+        .sidebar {
+            width: 70px;
+            padding: 22px 9px;
+        }
+
+        .brand {
+            justify-content: center;
+            padding: 0;
+        }
+
+        .brand h2,
+        .menu-label,
+        .nav-text,
+        .profile-info {
+            display: none;
+        }
+
+        .nav-item {
+            justify-content: center;
+            padding: 14px 5px;
+        }
+
+        .sidebar-profile {
+            justify-content: center;
+            padding-left: 0;
+            padding-right: 0;
+        }
+
+        .main {
+            margin-left: 70px;
+            width: calc(100% - 70px);
+            padding: 20px 14px;
+        }
+
+        .welcome {
+            padding: 22px;
+        }
+
+        .welcome h1 {
+            font-size: 19px;
+        }
+
+        .welcome-badge,
+        .date-label {
+            display: none;
+        }
+
+        .stats-grid {
+            gap: 10px;
+        }
+
+        .stat-card {
+            padding: 14px;
+        }
+
+        .stat-card h2 {
+            font-size: 21px;
+        }
+
+        .environment-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .map-container {
+            height: 350px;
+        }
+    }
+</style>
+```
+
+\</head>
+
+\<body>
+
+\<div class="layout">
+
+```
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+    <div class="brand">
+        <div class="brand-icon">🌊</div>
+        <h2>BLUE<span>FIN</span></h2>
+    </div>
+
+    <p class="menu-label">MAIN MENU</p>
+
+    <nav class="nav-menu">
+
+        <a class="nav-item active" href="#overview">
+            <span class="nav-icon">▦</span>
+            <span class="nav-text">Overview</span>
+        </a>
+
+        <a class="nav-item" href="#global-map">
+            <span class="nav-icon">🌍</span>
+            <span class="nav-text">Global Fish Map</span>
+        </a>
+
+        <a class="nav-item" href="#species">
+            <span class="nav-icon">🐟</span>
+            <span class="nav-text">Species Explorer</span>
+        </a>
+
+        <a class="nav-item" href="#observations">
+            <span class="nav-icon">📍</span>
+            <span class="nav-text">Fish Observations</span>
+        </a>
+
+        <a class="nav-item" href="#environment">
+            <span class="nav-icon">🌡️</span>
+            <span class="nav-text">Environmental Data</span>
+        </a>
+
+        <a class="nav-item" href="#predictions">
+            <span class="nav-icon">🧠</span>
+            <span class="nav-text">Predictions</span>
+        </a>
+
+    </nav>
+
+    <div class="sidebar-bottom">
+
+        <p class="menu-label">ACCOUNT</p>
+
+        <nav class="nav-menu">
+
+            <a class="nav-item" href="#settings">
+                <span class="nav-icon">⚙️</span>
+                <span class="nav-text">Settings</span>
+            </a>
+
+            <a class="nav-item" href="#" id="logoutButton">
+                <span class="nav-icon">↪</span>
+                <span class="nav-text">Logout</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-profile">
+
+            <div class="avatar" id="userAvatar">U</div>
+
+            <div class="profile-info">
+                <p id="userName">Loading profile...</p>
+                <small id="userEmail">Loading profile...</small>
+            </div>
+
+        </div>
+
+    </div>
+
+</aside>
+
+
+<!-- MAIN CONTENT -->
+
+<main class="main" id="overview">
+
+    <header class="topbar">
+
+        <div>
+            <p class="breadcrumb">
+                Bluefin / <span>Dashboard</span>
+            </p>
+
+            <h2>Dashboard Overview</h2>
+        </div>
+
+        <div class="top-actions">
+            <div class="date-label" id="currentDate">
+                Loading date...
+            </div>
+
+            <div class="notification">🔔</div>
+        </div>
+
+    </header>
+
+
+    <!-- WELCOME -->
+
+    <section class="welcome">
+
+        <div>
+            <h1>
+                Welcome back,
+                <span id="welcomeName">Explorer</span>! 👋
+            </h1>
+
+            <p>
+                Explore marine biodiversity and understand our oceans through data.
+            </p>
+        </div>
+
+        <div class="welcome-badge">
+            ● Bluefin Intelligence Platform
+        </div>
+
+    </section>
+
+
+    <!-- STATISTICS -->
+
+    <div class="section-heading">
+
+        <h3>Platform Overview</h3>
+
+        <span>Live database statistics will appear here</span>
+
+    </div>
+
+
+    <section class="stats-grid">
+
+        <div class="stat-card">
+
+            <div class="stat-top">
+                <div class="stat-icon icon-blue">🐟</div>
+                <span class="stat-status">Database</span>
+            </div>
+
+            <h2 id="totalObservations">--</h2>
+            <p>Total Fish Observations</p>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <div class="stat-top">
+                <div class="stat-icon icon-green">🧬</div>
+                <span class="stat-status">Database</span>
+            </div>
+
+            <h2 id="totalSpecies">--</h2>
+            <p>Recorded Species</p>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <div class="stat-top">
+                <div class="stat-icon icon-orange">🌍</div>
+                <span class="stat-status">Analytics</span>
+            </div>
+
+            <h2 id="totalLocations">--</h2>
+            <p>Mapped Locations</p>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <div class="stat-top">
+                <div class="stat-icon icon-purple">🌡️</div>
+                <span class="stat-status">Database</span>
+            </div>
+
+            <h2 id="totalEnvironmental">--</h2>
+            <p>Environmental Records</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- GLOBAL MAP + SPECIES -->
+
+    <section class="content-grid">
+
+        <!-- GLOBAL FISH MAP -->
+
+        <div class="panel" id="global-map">
+
+            <div class="panel-header">
+
+                <h3>Global Fish Distribution</h3>
+
+                <span>Geospatial Analysis</span>
+
+            </div>
+
+            <div class="map-container">
+
+                <iframe
+                    src="/global-map"
+                    title="Bluefin Global Fish Distribution Map"
+                    loading="lazy"
+                    allowfullscreen>
+                </iframe>
+
+            </div>
+
+        </div>
+
+
+        <!-- SPECIES DISTRIBUTION -->
+
+        <div class="panel" id="species">
+
+            <div class="panel-header">
+
+                <h3>Species Distribution</h3>
+
+                <span>Species Analytics</span>
+
+            </div>
+
+            <div class="chart-container">
+
+                <div class="chart-empty">
+                    Species analytics will load from the database.
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ENVIRONMENT + ACTIVITY -->
+
+    <section class="content-grid">
+
+        <!-- ENVIRONMENT -->
+
+        <div class="panel" id="environment">
+
+            <div class="panel-header">
+
+                <h3>Environmental Intelligence</h3>
+
+                <span>Ocean Conditions</span>
+
+            </div>
+
+            <div class="environment-grid">
+
+                <div class="environment-card">
+
+                    <div class="env-icon">🌡️</div>
+
+                    <h4>Sea Surface Temperature</h4>
+
+                    <p>NOAA ocean temperature observations</p>
+
+                </div>
+
+
+                <div class="environment-card">
+
+                    <div class="env-icon">🟢</div>
+
+                    <h4>Chlorophyll-a</h4>
+
+                    <p>Marine productivity measurements</p>
+
+                </div>
+
+
+                <div class="environment-card">
+
+                    <div class="env-icon">🌊</div>
+
+                    <h4>Ocean Conditions</h4>
+
+                    <p>Environmental data analysis</p>
+
+                </div>
+
+
+                <div class="environment-card">
+
+                    <div class="env-icon">📊</div>
+
+                    <h4>Habitat Analysis</h4>
+
+                    <p>Species and habitat relationships</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- RECENT OBSERVATIONS -->
+
+        <div class="panel" id="observations">
+
+            <div class="panel-header">
+
+                <h3>Recent Observations</h3>
+
+                <span>Latest database activity</span>
+
+            </div>
+
+            <div class="activity-empty">
+
+                <div>📡</div>
+
+                <p>Observation activity will appear here.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PREDICTIONS -->
+
+    <section class="panel" id="predictions" style="margin-top:20px;">
+
+        <div class="panel-header">
+
+            <h3>AI Fish Habitat Predictions</h3>
+
+            <span>Machine Learning Intelligence</span>
+
+        </div>
+
+        <div class="activity-empty">
+
+            <div>🧠</div>
+
+            <p>
+                AI-powered habitat prediction results will appear here.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        © 2026 Bluefin | Fish Mapping & Marine Intelligence Platform
+
+    </footer>
+
+</main>
+```
+
+\</div>
+
+\<!-- JAVASCRIPT -->
+
+\<script>  // ==========================================
+// 1. DISPLAY CURRENT DATE
+// ==========================================
+
+document.getElementById("currentDate").textContent =
+    new Date().toLocaleDateString("en-IN", {
+        day: "2-digit",
+        month: "short",
+        year: "numeric"
+    });
+
+
+// ==========================================
+// 2. GET LOGIN TOKEN
+// ==========================================
+
+function getToken() {
+
+    return (
+        localStorage.getItem("bluefin_access_token") ||
+        sessionStorage.getItem("bluefin_access_token")
+    );
+
+}
+
+
+// ==========================================
+// 3. CLEAR AUTHENTICATION DATA
+// ==========================================
+
+function clearAuthData() {
+
+    sessionStorage.removeItem("bluefin_access_token");
+    localStorage.removeItem("bluefin_access_token");
+
+    sessionStorage.removeItem("bluefin_user");
+    localStorage.removeItem("bluefin_user");
+
+}
+
+
+// ==========================================
+// 4. DISPLAY USER PROFILE
+// ==========================================
+
+function displayUser(user) {
+
+    if (!user) {
+        throw new Error("User information not found in API response.");
+    }
+
+    // Handle different possible field names
+    const fullName =
+        user.full_name ||
+        user.name ||
+        user.username;
+
+    const email =
+        user.email ||
+        user.email_address;
+
+    if (!fullName) {
+        throw new Error("User full name is missing.");
+    }
+
+    // Update sidebar profile
+    document.getElementById("userName").textContent = fullName;
+
+    document.getElementById("userEmail").textContent =
+        email || "Email not available";
+
+    // Update welcome message
+    document.getElementById("welcomeName").textContent =
+        fullName.trim().split(" ")[0];
+
+    // Update avatar
+    document.getElementById("userAvatar").textContent =
+        fullName.trim().charAt(0).toUpperCase();
+
+    // Store current user's information
+    const userData = JSON.stringify(user);
+
+    if (localStorage.getItem("bluefin_access_token")) {
+
+        localStorage.setItem("bluefin_user", userData);
+
+    } else {
+
+        sessionStorage.setItem("bluefin_user", userData);
+
+    }
+
+}
+
+
+// ==========================================
+// 5. VERIFY USER AUTHENTICATION
+// ==========================================
+
+async function verifyUser() {
+
+    const token = getToken();
+
+    // Check whether token exists
+    if (!token) {
+
+        clearAuthData();
+
+        window.location.replace("/");
+
+        return;
+
+    }
+
+    try {
+
+        const response = await fetch("/api/v1/auth/me", {
+
+            method: "GET",
+
+            headers: {
+                "Authorization": `Bearer ${token}`,
+                "Content-Type": "application/json"
+            }
+
+        });
+
+
+        // Handle invalid or expired token
+        if (response.status === 401 || response.status === 403) {
+
+            clearAuthData();
+
+            window.location.replace("/");
+
+            return;
+
+        }
+
+
+        if (!response.ok) {
+
+            throw new Error(
+                `Profile API failed with status ${response.status}`
+            );
+
+        }
+
+
+        // Read API response
+        const data = await response.json();
+
+        console.log("Complete API response:", data);
+
+
+        // ==========================================
+        // 6. EXTRACT USER INFORMATION
+        // ==========================================
+
+        let user = null;
+
+        // Response format 1:
+        // { "user": { "full_name": "...", "email": "..." } }
+
+        if (data.user) {
+
+            user = data.user;
+
+        }
+
+        // Response format 2:
+        // { "data": { "user": { ... } } }
+
+        else if (data.data && data.data.user) {
+
+            user = data.data.user;
+
+        }
+
+        // Response format 3:
+        // { "full_name": "...", "email": "..." }
+
+        else if (data.full_name || data.name) {
+
+            user = data;
+
+        }
+
+        // Response format 4:
+        // { "data": { "full_name": "...", "email": "..." } }
+
+        else if (data.data && data.data.full_name) {
+
+            user = data.data;
+
+        }
+
+
+        // ==========================================
+        // 7. UPDATE DASHBOARD PROFILE
+        // ==========================================
+
+        if (!user) {
+
+            console.error("Unexpected API response:", data);
+
+            throw new Error(
+                "Unable to find user information in API response."
+            );
+
+        }
+
+        displayUser(user);
+
+        console.log("Bluefin user authenticated:", user);
+
+    }
+
+    catch (error) {
+
+        console.error("Authentication/Profile Error:", error);
+
+        document.getElementById("userName").textContent =
+            "Profile unavailable";
+
+        document.getElementById("userEmail").textContent =
+            "Unable to load user information";
+
+        document.getElementById("welcomeName").textContent =
+            "Explorer";
+
+    }
+
+}
+
+
+// ==========================================
+// 8. LOGOUT
+// ==========================================
+
+document.getElementById("logoutButton").addEventListener(
+    "click",
+    function(event) {
+
+        event.preventDefault();
+
+        clearAuthData();
+
+        window.location.replace("/");
+
+    }
+);
+
+
+// ==========================================
+// 9. SIDEBAR ACTIVE STATE
+// ==========================================
+
+document.querySelectorAll(".nav-item").forEach(item => {
+
+    item.addEventListener("click", function() {
+
+        if (this.id !== "logoutButton") {
+
+            document.querySelectorAll(".nav-item").forEach(nav => {
+
+                nav.classList.remove("active");
+
+            });
+
+            this.classList.add("active");
+
+        }
+
+    });
+
+});
+
+
+// ==========================================
+// 10. START DASHBOARD
+// ==========================================
+
+verifyUser();
+</script>
+
+\</body> \</html>

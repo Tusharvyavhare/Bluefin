@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BLUEFIN – Login</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --aqua:#38e0c8;
+    --sky:#2bb4e0;
+    --coral:#ff6b5b;
+    --deep:#052033;
+    --trench:#020e17;
+  }
+
+  * {
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+  }
+
+  html, body {
+    height:100%;
+  }
+
+  body {
+    font-family:"Figtree", system-ui, sans-serif;
+    color:#fff;
+    overflow:hidden;
+    background:linear-gradient(180deg,#0f6a86 0%,#0a4a68 22%,var(--deep) 60%,var(--trench) 100%);
+    position:relative;
+  }
+
+  /* Light rays */
+  .rays {
+    position:absolute;
+    inset:0;
+    pointer-events:none;
+    background:repeating-linear-gradient(
+      105deg,
+      rgba(255,255,255,.07) 0 40px,
+      transparent 40px 140px
+    );
+    -webkit-mask-image:linear-gradient(180deg,#000,transparent 65%);
+    mask-image:linear-gradient(180deg,#000,transparent 65%);
+    animation:sway 14s ease-in-out infinite alternate;
+  }
+
+  @keyframes sway {
+    to { transform:translateX(50px); }
+  }
+
+  /* Dotted world map */
+  .map {
+    position:absolute;
+    left:2vw;
+    top:50%;
+    width:62vw;
+    max-width:980px;
+    transform:translateY(-52%);
+    opacity:.95;
+  }
+
+  .map .land {
+    fill:#7fe9dc;
+    opacity:.38;
+  }
+
+  .map .pin {
+    fill:var(--coral);
+  }
+
+  .map .halo {
+    fill:none;
+    stroke:var(--coral);
+    stroke-width:1.5;
+    transform-box:fill-box;
+    transform-origin:center;
+    animation:pulse 2.8s ease-out infinite;
+  }
+
+  .map text {
+    fill:#fff;
+    font:600 11px "Figtree",sans-serif;
+    paint-order:stroke;
+    stroke:rgba(2,14,23,.85);
+    stroke-width:3px;
+  }
+
+  @keyframes pulse {
+    0% { transform:scale(.6); opacity:1; }
+    100% { transform:scale(4); opacity:0; }
+  }
+
+  /* Swimming fish */
+  .fish {
+    position:absolute;
+    right:-160px;
+    left: auto;
+    animation:swim linear infinite;
+  }
+
+  .fish svg {
+    display:block;
+    animation:bob 3s ease-in-out infinite alternate;
+  }
+
+  .f1 {
+    top:16%;
+    width:70px;
+    animation-duration:30s;
+  }
+
+  .f2 {
+    top:72%;
+    width:110px;
+    animation-duration:44s;
+    animation-delay:-12s;
+  }
+
+  .f3 {
+    top:86%;
+    width:46px;
+    animation-duration:24s;
+    animation-delay:-5s;
+  }
+
+  @keyframes swim {
+    to { transform:translateX(calc(-100vw - 320px)); }
+  }
+
+  @keyframes bob {
+    to { transform:translateY(14px) rotate(3deg); }
+  }
+
+  /* Bubbles */
+  .bubble {
+    position:absolute;
+    bottom:-20px;
+    border-radius:50%;
+    border:1.5px solid rgba(255,255,255,.35);
+    background:radial-gradient(
+      circle at 30% 30%,
+      rgba(255,255,255,.35),
+      rgba(255,255,255,0) 60%
+    );
+    animation:rise linear infinite;
+  }
+
+  @keyframes rise {
+    to {
+      transform:translateY(-110vh) translateX(30px);
+      opacity:0;
+    }
+  }
+
+  /* Waves */
+  .waves {
+    position:absolute;
+    left:0;
+    bottom:0;
+    width:200%;
+    height:90px;
+    animation:slide 18s linear infinite;
+    opacity:.5;
+  }
+
+  @keyframes slide {
+    to { transform:translateX(-50%); }
+  }
+
+  /* Branding */
+  .brand {
+    position:absolute;
+    top:34px;
+    left:44px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font:700 1.4rem "Bricolage Grotesque",sans-serif;
+    z-index:3;
+  }
+
+  .brand svg {
+    width:36px;
+    height:36px;
+  }
+
+  .hero {
+    position:absolute;
+    left:44px;
+    bottom:64px;
+    z-index:3;
+    max-width:520px;
+  }
+
+  .hero h1 {
+    font:700 clamp(2rem,3.6vw,3.3rem)/1.08 "Bricolage Grotesque",sans-serif;
+    text-shadow:0 4px 24px rgba(2,14,23,.6);
+  }
+
+  .hero p {
+    margin-top:12px;
+    color:#cfe8ee;
+    line-height:1.55;
+    max-width:42ch;
+    text-shadow:0 2px 12px rgba(2,14,23,.7);
+  }
+
+  /* Login card */
+  .stage {
+    position:relative;
+    z-index:4;
+    height:100%;
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+    padding:24px 6vw;
+  }
+
+  .card {
+    width:100%;
+    max-width:400px;
+    padding:36px 32px;
+    border-radius:22px;
+    background:rgba(255,255,255,.09);
+    border:1px solid rgba(255,255,255,.22);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    box-shadow:
+      0 30px 80px rgba(2,14,23,.55),
+      inset 0 1px 0 rgba(255,255,255,.25);
+  }
+
+  .card h2 {
+    font:700 2rem "Bricolage Grotesque",sans-serif;
+  }
+
+  .card .hint {
+    color:#bcd8e0;
+    margin:6px 0 26px;
+  }
+
+  label {
+    display:block;
+    font-weight:600;
+    font-size:.9rem;
+    margin-bottom:6px;
+  }
+
+  .field {
+    position:relative;
+    margin-bottom:18px;
+  }
+
+  input[type=email],
+  input[type=password],
+  input[type=text] {
+    width:100%;
+    padding:13px 14px;
+    font:inherit;
+    color:#fff;
+    border-radius:12px;
+    background:rgba(2,14,23,.35);
+    border:1.5px solid rgba(255,255,255,.2);
+    transition:border-color .2s, box-shadow .2s;
+  }
+
+  input::placeholder {
+    color:#86a9b5;
+  }
+
+  input:focus {
+    outline:none;
+    border-color:var(--aqua);
+    box-shadow:0 0 0 4px rgba(56,224,200,.22);
+  }
+
+  .toggle {
+    position:absolute;
+    right:12px;
+    top:34px;
+    background:none;
+    border:0;
+    color:#9fc3cf;
+    font:inherit;
+    font-size:.85rem;
+    cursor:pointer;
+  }
+
+  .toggle:focus-visible {
+    outline:2px solid var(--aqua);
+    border-radius:4px;
+  }
+
+  .row {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    font-size:.9rem;
+    margin-bottom:22px;
+  }
+
+  .row label {
+    display:flex;
+    align-items:center;
+    gap:8px;
+    margin:0;
+    font-weight:500;
+  }
+
+  .row input {
+    accent-color:var(--aqua);
+  }
+
+  .row a,
+  .foot a {
+    color:var(--aqua);
+    font-weight:600;
+    text-decoration:none;
+  }
+
+  .row a:hover,
+  .foot a:hover {
+    text-decoration:underline;
+  }
+
+  button.login {
+    width:100%;
+    padding:14px;
+    border:0;
+    border-radius:12px;
+    cursor:pointer;
+    font:700 1rem "Figtree",sans-serif;
+    color:#03202e;
+    background:linear-gradient(135deg,var(--aqua),var(--sky));
+    transition:transform .15s, box-shadow .2s;
+  }
+
+  button.login:hover {
+    transform:translateY(-2px);
+    box-shadow:0 10px 26px rgba(56,224,200,.35);
+  }
+
+  button.login:disabled {
+    opacity:.65;
+    cursor:not-allowed;
+    transform:none;
+  }
+
+  button.login:focus-visible {
+    outline:3px solid #fff;
+    outline-offset:2px;
+  }
+
+  .msg {
+    min-height:20px;
+    margin-top:14px;
+    font-size:.9rem;
+    color:#ffb1a8;
+  }
+
+  .msg.ok {
+    color:var(--aqua);
+  }
+
+  .foot {
+    margin-top:16px;
+    text-align:center;
+    font-size:.92rem;
+    color:#bcd8e0;
+  }
+
+  @media (max-width:900px) {
+    .map {
+      width:130vw;
+      left:-15vw;
+      opacity:.5;
+    }
+
+    .hero {
+      display:none;
+    }
+
+    .stage {
+      justify-content:center;
+    }
+
+    .brand {
+      left:24px;
+      top:22px;
+    }
+  }
+
+  @media (max-height:640px) {
+    body { overflow:auto; }
+    .stage { height:auto; min-height:100%; }
+  }
+
+  @media (prefers-reduced-motion:reduce) {
+    *, *::before {
+      animation:none !important;
+    }
+  }
+</style>
+</head>
+
+<body>
+
+  <div class="rays"></div>
+
+  <svg class="map" id="map" viewBox="0 0 640 280"
+       aria-label="World map of fish sightings"></svg>
+
+  <!-- Swimming fish -->
+  <div class="fish f1">
+    <svg viewBox="0 0 120 60">
+      <path d="M8 30C28 6 60 6 82 30 60 54 28 54 8 30Zm74 0 30-20v40L82 30Z"
+            fill="#ffb347"/>
+      <circle cx="26" cy="27" r="3" fill="#020e17"/>
+    </svg>
+  </div>
+
+  <div class="fish f2">
+    <svg viewBox="0 0 120 60">
+      <path d="M8 30C28 6 60 6 82 30 60 54 28 54 8 30Zm74 0 30-20v40L82 30Z"
+            fill="#38e0c8" opacity=".6"/>
+      <circle cx="26" cy="27" r="3" fill="#020e17"/>
+    </svg>
+  </div>
+
+  <div class="fish f3">
+    <svg viewBox="0 0 120 60">
+      <path d="M8 30C28 6 60 6 82 30 60 54 28 54 8 30Zm74 0 30-20v40L82 30Z"
+            fill="#ff6b5b" opacity=".85"/>
+      <circle cx="26" cy="27" r="3" fill="#020e17"/>
+    </svg>
+  </div>
+
+  <div id="bubbles"></div>
+
+  <!-- Waves -->
+  <svg class="waves" viewBox="0 0 1200 90"
+       preserveAspectRatio="none" aria-hidden="true">
+
+    <path d="M0 45 Q75 5 150 45 T300 45 T450 45 T600 45 T750 45 T900 45 T1050 45 T1200 45 V90 H0Z"
+          fill="#38e0c8" opacity=".25"/>
+
+    <path d="M0 60 Q75 25 150 60 T300 60 T450 60 T600 60 T750 60 T900 60 T1050 60 T1200 60 V90 H0Z"
+          fill="#2bb4e0" opacity=".3"/>
+
+  </svg>
+
+  <!-- Brand -->
+  <div class="brand">
+    <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+      <circle cx="32" cy="32" r="29"
+              stroke="#38e0c8" stroke-width="3"/>
+      <path d="M12 32c9-11 19-11 27 0-8 11-18 11-27 0Zm27 0 13-9v18l-13-9Z"
+            fill="#38e0c8"/>
+    </svg>
+
+    BLUEFIN
+  </div>
+
+  <!-- Hero section -->
+  <div class="hero">
+    <h1>Every fish species, mapped worldwide.</h1>
+
+    <p>
+      Record sightings, explore habitats and follow species
+      across the world's oceans, rivers and lakes.
+    </p>
+  </div>
+
+  <!-- Login section -->
+  <div class="stage">
+
+    <main class="card">
+
+      <h2>Welcome back</h2>
+
+      <p class="hint">
+        Log in to continue to your species map.
+      </p>
+
+      <form id="loginForm" novalidate>
+
+        <div class="field">
+          <label for="email">Email</label>
+
+          <input
+            type="email"
+            id="email"
+            placeholder="you@example.com"
+            autocomplete="email"
+            required
+          >
+        </div>
+
+        <div class="field">
+
+          <label for="password">Password</label>
+
+          <input
+            type="password"
+            id="password"
+            placeholder="Enter your password"
+            autocomplete="current-password"
+            required
+          >
+
+          <button
+            type="button"
+            class="toggle"
+            id="toggle"
+          >
+            Show
+          </button>
+
+        </div>
+
+        <div class="row">
+
+          <label>
+            <input type="checkbox" id="rememberMe">
+            Keep me logged in
+          </label>
+
+          <a href="#">Reset password</a>
+
+        </div>
+
+        <button type="submit" class="login">
+          Log in
+        </button>
+
+        <p class="msg" id="msg" role="alert"></p>
+
+      </form>
+
+      <p class="foot">
+        New to BLUEFIN?
+        <a href="/signup">Create an account</a>
+      </p>
+
+    </main>
+
+  </div>
+
+<script>
+
+    // ==========================================
+    // 1. DOTTED WORLD MAP
+    // ==========================================
+
+    const land = [
+        [[10,17],[23,29]], [[6,18],[22,30],[42,62]],
+        [[3,19],[23,29],[34,37],[40,63]],
+        [[2,20],[26,27],[33,38],[40,63]],
+        [[2,21],[32,63]], [[3,21],[30,32],[34,62]],
+        [[4,22],[31,63]], [[5,23],[30,62]],
+        [[6,21],[30,33],[36,62]], [[7,20],[30,33],[36,62]],
+        [[7,19],[29,58]], [[8,17],[29,57]],
+        [[9,16],[29,41],[42,45],[47,49],[51,56]],
+        [[10,14],[29,41],[43,44],[46,48],[52,56]],
+        [[12,15],[19,26],[29,40],[47,48],[53,57]],
+        [[19,26],[30,40],[54,60]],
+        [[18,25],[31,41],[52,60]],
+        [[18,26],[32,41],[52,58]],
+        [[19,26],[33,40],[52,58]],
+        [[19,26],[33,40],[53,59]],
+        [[20,25],[34,40],[52,59]],
+        [[20,25],[34,40],[52,59]],
+        [[20,24],[34,40],[53,59]],
+        [[20,23],[35,38],[54,58]],
+        [[20,22],[58,60]], [[20,22],[60,61]],
+        [[20,21]]
+    ];
+
+    const map = document.getElementById("map");
+
+    let svg = "";
+
+    land.forEach((row, r) => {
+
+        row.forEach(([a, b]) => {
+
+            for (let c = a; c <= b; c++) {
+
+                svg += `<circle class="land"
+                    cx="${c * 10 + 5}"
+                    cy="${r * 10 + 5}"
+                    r="3.2"/>`;
+
+            }
+
+        });
+
+    });
+
+    // Fish sightings
+
+    [
+        [54,16,"Clownfish","l"],
+        [25,8,"Atlantic bluefin tuna","l"],
+        [35,23,"Great white shark","r"],
+        [21,15,"Arapaima","r"],
+        [56,20,"Barramundi","r"]
+    ].forEach(([c, r, name, side], i) => {
+
+        const x = c * 10 + 5;
+        const y = r * 10 + 5;
+
+        const tx = side === "r" ? x + 12 : x - 12;
+        const anchor = side === "r" ? "start" : "end";
+
+        svg += `
+            <circle class="halo"
+                cx="${x}"
+                cy="${y}"
+                r="5"
+                style="animation-delay:${i * 0.6}s"/>
+
+            <circle class="pin"
+                cx="${x}"
+                cy="${y}"
+                r="4.5"/>
+
+            <text
+                x="${tx}"
+                y="${y + 4}"
+                text-anchor="${anchor}">
+                ${name}
+            </text>
+        `;
+
+    });
+
+    map.innerHTML = svg;
+
+
+    // ==========================================
+    // 2. BUBBLE ANIMATION
+    // ==========================================
+
+    const bubbles = document.getElementById("bubbles");
+
+    for (let i = 0; i < 16; i++) {
+
+        const size = 6 + Math.random() * 18;
+
+        const bubble = document.createElement("span");
+
+        bubble.className = "bubble";
+
+        bubble.style.cssText = `
+            left:${Math.random() * 100}%;
+            width:${size}px;
+            height:${size}px;
+            animation-duration:${8 + Math.random() * 12}s;
+            animation-delay:${-Math.random() * 16}s;
+        `;
+
+        bubbles.appendChild(bubble);
+
+    }
+
+
+    // ==========================================
+    // 3. LOGIN ELEMENTS
+    // ==========================================
+
+    const email = document.getElementById("email");
+
+    const pass = document.getElementById("password");
+
+    const msg = document.getElementById("msg");
+
+    const loginForm = document.getElementById("loginForm");
+
+    const loginButton = loginForm.querySelector(
+        "button[type='submit']"
+    );
+
+    const rememberMe = document.getElementById("rememberMe");
+
+
+    // ==========================================
+    // 4. PASSWORD VISIBILITY
+    // ==========================================
+
+    document.getElementById("toggle").addEventListener(
+        "click",
+        function () {
+
+            const show = pass.type === "password";
+
+            pass.type = show ? "text" : "password";
+
+            this.textContent = show ? "Hide" : "Show";
+
+        }
+    );
+
+
+    // ==========================================
+    // 5. LOGIN FORM SUBMISSION
+    // ==========================================
+
+    loginForm.addEventListener("submit", async function (e) {
+
+        e.preventDefault();
+
+        msg.className = "msg";
+        msg.textContent = "";
+
+        const emailValue = email.value.trim().toLowerCase();
+
+        const passwordValue = pass.value;
+
+
+        // Validate email
+
+        if (!/^\S+@\S+\.\S+$/.test(emailValue)) {
+
+            msg.textContent = "Enter a valid email address.";
+
+            email.focus();
+
+            return;
+
+        }
+
+
+        // Validate password
+
+        if (passwordValue.length < 8) {
+
+            msg.textContent = "Password must be at least 8 characters.";
+
+            pass.focus();
+
+            return;
+
+        }
+
+
+        // Disable button
+
+        loginButton.disabled = true;
+
+        loginButton.textContent = "Logging in...";
+
+
+        try {
+
+            // Send login request to FastAPI
+
+            const response = await fetch("/api/v1/auth/login", {
+
+                method: "POST",
+
+                headers: {
+                    "Content-Type": "application/json"
+                },
+
+                body: JSON.stringify({
+
+                    email: emailValue,
+
+                    password: passwordValue
+
+                })
+
+            });
+
+
+            // Read response
+
+            const data = await response.json();
+
+
+            // Check login response
+
+            if (!response.ok) {
+
+                throw new Error(
+                    data.detail || "Invalid email or password."
+                );
+
+            }
+
+
+            // Check required response fields
+
+            if (!data.access_token || !data.user) {
+
+                throw new Error(
+                    "Login response is missing authentication information."
+                );
+
+            }
+
+
+            // ==========================================
+            // 6. SAVE AUTHENTICATION TOKEN
+            // ==========================================
+
+            const token = data.access_token;
+
+            const userData = JSON.stringify(data.user);
+
+
+            if (rememberMe.checked) {
+
+                localStorage.setItem(
+                    "bluefin_access_token",
+                    token
+                );
+
+                localStorage.setItem(
+                    "bluefin_user",
+                    userData
+                );
+
+                sessionStorage.removeItem(
+                    "bluefin_access_token"
+                );
+
+                sessionStorage.removeItem(
+                    "bluefin_user"
+                );
+
+            } else {
+
+                sessionStorage.setItem(
+                    "bluefin_access_token",
+                    token
+                );
+
+                sessionStorage.setItem(
+                    "bluefin_user",
+                    userData
+                );
+
+                localStorage.removeItem(
+                    "bluefin_access_token"
+                );
+
+                localStorage.removeItem(
+                    "bluefin_user"
+                );
+
+            }
+
+
+            // ==========================================
+            // 7. LOGIN SUCCESS
+            // ==========================================
+
+            msg.className = "msg ok";
+
+            msg.textContent =
+                `Welcome, ${data.user.full_name}! Redirecting to dashboard...`;
+
+
+            console.log("BLUEFIN LOGIN SUCCESS");
+
+            console.log("Authenticated user:", data.user);
+
+
+            // ==========================================
+            // 8. REDIRECT TO DASHBOARD
+            // ==========================================
+
+            loginButton.textContent = "Opening Dashboard...";
+
+            console.log("LOGIN SUCCESS: Redirect starting");
+console.log("Current URL:", window.location.href);
+console.log(
+    "Token available:",
+    !!(
+        localStorage.getItem("bluefin_access_token") ||
+        sessionStorage.getItem("bluefin_access_token")
+    )
+);
+
+window.location.href = "/dashboard";
+
+
+        } catch (error) {
+
+            // Handle errors
+
+            console.error("BLUEFIN LOGIN ERROR:", error);
+
+            msg.className = "msg";
+
+            msg.textContent =
+                error.message || "Unable to connect to Bluefin server.";
+
+
+            loginButton.disabled = false;
+
+            loginButton.textContent = "Log in";
+
+        }
+
+    });
+
+</script>
+</body>
+</html>
