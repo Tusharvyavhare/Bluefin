@@ -4,7 +4,7 @@ from fastapi import FastAPI
 from fastapi.responses import FileResponse
 
 from backend.app.auth import router as auth_router
-
+from backend.app.dashboard import router as dashboard_router
 
 app = FastAPI(
     title="Bluefin API",
@@ -18,7 +18,7 @@ app = FastAPI(
 # ==========================================
 
 app.include_router(auth_router)
-
+app.include_router(dashboard_router)
 
 # ==========================================
 # PROJECT PATHS
