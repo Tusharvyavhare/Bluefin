@@ -1,0 +1,12 @@
+column,missing_count,missing_percentage,data_type
+observation_id,0,0.0,object
+common_name,19258,96.51,object
+scientific_name,0,0.0,object
+latitude,0,0.0,float64
+longitude,0,0.0,float64
+observation_date,636,3.19,object
+depth_m,14021,70.27,float64
+sea_surface_temperature,19732,98.89,float64
+chlorophyll_a,19777,99.11,float64
+sst_measurement_date,19707,98.76,object
+chlorophyll_measurement_date,19721,98.83,object

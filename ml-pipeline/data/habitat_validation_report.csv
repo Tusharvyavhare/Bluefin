@@ -1,0 +1,71 @@
+scientific_name,common_name,habitat,is_marine,is_brackish,is_freshwater,total_observations,LAND_INTERSECTION,OCEAN_CANDIDATE,INVALID_COORDINATES,habitat_validation
+Abudefduf bengalensis,,Marine,True,False,False,300,146,154,0,MARINE_SPECIES_LAND_REVIEW
+Acanthurus achilles,,Marine,True,False,False,300,160,140,0,MARINE_SPECIES_LAND_REVIEW
+Aluterus monoceros,,Marine,True,False,False,300,163,137,0,MARINE_SPECIES_LAND_REVIEW
+Anarrhichthys ocellatus,,Marine,True,False,False,300,73,227,0,MARINE_SPECIES_LAND_REVIEW
+Anchoa mitchilli,,Marine and Brackish and Freshwater,True,True,True,300,168,132,0,MIXED_HABITAT
+Argentina sphyraena,,Marine,True,False,False,300,0,300,0,HABITAT_CONSISTENT_SCREENING
+Argyrozona argyrozona,,Marine,True,False,False,300,23,277,0,MARINE_SPECIES_LAND_REVIEW
+Ariopsis felis,,Marine and Brackish,True,True,False,300,173,127,0,MIXED_HABITAT
+Bathygobius cocosensis,,Marine and Brackish,True,True,False,300,207,93,0,MIXED_HABITAT
+Cebidichthys violaceus,,Marine,True,False,False,300,209,91,0,MARINE_SPECIES_LAND_REVIEW
+Champsocephalus esox,,Marine,True,False,False,58,6,52,0,MARINE_SPECIES_LAND_REVIEW
+Chlorurus microrhinos,,Marine,True,False,False,300,35,265,0,MARINE_SPECIES_LAND_REVIEW
+Chromis chromis,,Marine,True,False,False,300,125,175,0,MARINE_SPECIES_LAND_REVIEW
+Chrysophrys auratus,,Marine and Brackish,True,True,False,0,0,0,0,MIXED_HABITAT
+Citharichthys sordidus,,Marine,True,False,False,300,35,265,0,MARINE_SPECIES_LAND_REVIEW
+Clupea harengus,,Marine and Brackish,True,True,False,300,4,296,0,MIXED_HABITAT
+Clupea pallasii,,Marine and Brackish and Freshwater,True,True,True,300,168,132,0,MIXED_HABITAT
+Coris julis,,Marine,True,False,False,300,128,172,0,MARINE_SPECIES_LAND_REVIEW
+Cynoscion arenarius,,Marine and Brackish,True,True,False,300,140,160,0,MIXED_HABITAT
+Cyttus australis,,Marine,True,False,False,300,16,284,0,MARINE_SPECIES_LAND_REVIEW
+Diplodus sargus,,Marine and Brackish,True,True,False,300,171,129,0,MIXED_HABITAT
+Epinephelus itajara,,Marine and Brackish,True,True,False,300,56,244,0,MIXED_HABITAT
+Forsterygion varium,,Marine,True,False,False,300,151,149,0,MARINE_SPECIES_LAND_REVIEW
+Gadus morhua,,Marine and Brackish,True,True,False,300,7,293,0,MIXED_HABITAT
+Hippoglossoides platessoides,,Marine,True,False,False,300,0,300,0,HABITAT_CONSISTENT_SCREENING
+Hoplostethus atlanticus,,Marine,True,False,False,300,0,300,0,HABITAT_CONSISTENT_SCREENING
+Hypsypops rubicundus,,Marine,True,False,False,300,151,149,0,MARINE_SPECIES_LAND_REVIEW
+Katsuwonus pelamis,Skipjack Tuna,Tropical and subtropical ocean waters,True,False,False,300,110,190,0,MARINE_SPECIES_LAND_REVIEW
+Lepidorhombus whiffiagonis,,Marine,True,False,False,300,0,300,0,HABITAT_CONSISTENT_SCREENING
+Lethrinus atkinsoni,,Marine,True,False,False,300,58,242,0,MARINE_SPECIES_LAND_REVIEW
+Lethrinus lentjan,,Marine and Brackish,True,True,False,300,72,228,0,MIXED_HABITAT
+Lutjanus kasmira,,Marine,True,False,False,300,106,194,0,MARINE_SPECIES_LAND_REVIEW
+Melanogrammus aeglefinus,,Marine,True,False,False,300,1,299,0,MARINE_SPECIES_LAND_REVIEW
+Melichthys niger,,Marine,True,False,False,300,78,222,0,MARINE_SPECIES_LAND_REVIEW
+Merlangius merlangus,,Marine and Brackish,True,True,False,300,1,299,0,MIXED_HABITAT
+Merluccius hubbsi,,Marine,True,False,False,300,56,244,0,MARINE_SPECIES_LAND_REVIEW
+Micromesistius australis,,Marine,True,False,False,300,0,300,0,HABITAT_CONSISTENT_SCREENING
+Mugil incilis,,Marine and Brackish,True,True,False,300,64,236,0,MIXED_HABITAT
+Myoxocephalus octodecemspinosus,,Marine and Brackish,True,True,False,300,122,178,0,MIXED_HABITAT
+Myoxocephalus scorpius,,Marine and Brackish,True,True,False,300,5,295,0,MIXED_HABITAT
+Nemadactylus macropterus,,Marine,True,False,False,300,30,270,0,MARINE_SPECIES_LAND_REVIEW
+Nemipterus furcosus,,Marine and Brackish,True,True,False,300,13,287,0,MIXED_HABITAT
+Paralichthys californicus,,Marine and Brackish,True,True,False,300,128,172,0,MIXED_HABITAT
+Patagonotothen ramsayi,,Marine,True,False,False,300,300,0,0,MARINE_SPECIES_LAND_REVIEW
+Pegusa lascaris,,Marine and Brackish,True,True,False,300,15,285,0,MIXED_HABITAT
+Perca flavescens,,Brackish and Freshwater,False,True,True,0,0,0,0,MIXED_HABITAT
+Phaeoptyx conklini,,Marine,True,False,False,300,47,253,0,MARINE_SPECIES_LAND_REVIEW
+Plectropomus leopardus,,Marine,True,False,False,300,75,225,0,MARINE_SPECIES_LAND_REVIEW
+Pleuronectes platessa,,Marine and Brackish,True,True,False,300,0,300,0,MIXED_HABITAT
+Pollachius virens,,Marine,True,False,False,300,9,291,0,MARINE_SPECIES_LAND_REVIEW
+Pomacanthus imperator,,Marine,True,False,False,300,63,237,0,MARINE_SPECIES_LAND_REVIEW
+Rhomboplites aurorubens,,Marine,True,False,False,300,22,278,0,MARINE_SPECIES_LAND_REVIEW
+Salmo trutta,,Marine and Brackish and Freshwater,True,True,True,300,299,1,0,MIXED_HABITAT
+Salvelinus alpinus,,Marine and Brackish and Freshwater,True,True,True,300,287,13,0,MIXED_HABITAT
+Sardinella longiceps,Indian Oil Sardine,Coastal marine waters of the Indian Ocean,True,False,False,77,35,42,0,MARINE_SPECIES_LAND_REVIEW
+Scarus iseri,,Marine,True,False,False,300,62,238,0,MARINE_SPECIES_LAND_REVIEW
+Sebastes atrovirens,,Marine,True,False,False,300,107,193,0,MARINE_SPECIES_LAND_REVIEW
+Sebastes auriculatus,,Marine,True,False,False,300,83,217,0,MARINE_SPECIES_LAND_REVIEW
+Sebastes helvomaculatus,,Marine,True,False,False,300,1,299,0,MARINE_SPECIES_LAND_REVIEW
+Sebastes melanops,,Marine,True,False,False,300,43,257,0,MARINE_SPECIES_LAND_REVIEW
+Sebastes miniatus,,Marine,True,False,False,300,50,250,0,MARINE_SPECIES_LAND_REVIEW
+Sebastes nebulosus,,Marine,True,False,False,300,17,283,0,MARINE_SPECIES_LAND_REVIEW
+Serranus scriba,,Marine,True,False,False,300,147,153,0,MARINE_SPECIES_LAND_REVIEW
+Siganus rivulatus,,Marine and Brackish,True,True,False,300,141,159,0,MIXED_HABITAT
+Symphodus melops,,Marine,True,False,False,300,98,202,0,MARINE_SPECIES_LAND_REVIEW
+Tarletonbeania crenularis,,Marine,True,False,False,300,4,296,0,MARINE_SPECIES_LAND_REVIEW
+Thunnus albacares,Yellowfin Tuna,Tropical and subtropical open ocean,True,True,False,319,59,260,0,MIXED_HABITAT
+Thyrsites atun,,Marine and Brackish,True,True,False,300,60,240,0,MIXED_HABITAT
+Trachipterus trachypterus,,Marine,True,False,False,300,15,285,0,MARINE_SPECIES_LAND_REVIEW
+Urophycis chuss,,Marine,True,False,False,300,17,283,0,MARINE_SPECIES_LAND_REVIEW

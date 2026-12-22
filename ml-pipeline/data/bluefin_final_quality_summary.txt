@@ -1,0 +1,37 @@
+BLUEFIN FINAL DATA QUALITY REPORT
+==================================
+Total observations: 19954
+Average provisional quality score: 83.57
+
+QUALITY CATEGORIES:
+quality_category
+HIGH        8345
+GOOD        6242
+MODERATE    5367
+LOW            0
+
+QUALITY FLAGS:
+quality_flags
+MISSING_DEPTH;MARINE_HABITAT_REVIEW;                                 5610
+NO_FLAGS                                                             3110
+LAND_INTERSECTION;MISSING_DEPTH;MARINE_HABITAT_REVIEW;               2983
+MISSING_DEPTH;                                                       2853
+MARINE_HABITAT_REVIEW;                                               2328
+LAND_INTERSECTION;MISSING_DEPTH;                                     2308
+DATE_ISSUE;MARINE_HABITAT_REVIEW;                                     247
+DATE_ISSUE;MISSING_DEPTH;MARINE_HABITAT_REVIEW;                       221
+LAND_INTERSECTION;                                                     48
+DATE_ISSUE;DEEP_WATER_REVIEW;MARINE_HABITAT_REVIEW;                    42
+DATE_ISSUE;                                                            40
+LAND_INTERSECTION;DATE_ISSUE;MISSING_DEPTH;MARINE_HABITAT_REVIEW;      36
+DEEP_WATER_REVIEW;MARINE_HABITAT_REVIEW;                               32
+DATE_ISSUE;DEEP_WATER_REVIEW;                                          32
+LAND_INTERSECTION;MARINE_HABITAT_REVIEW;                               32
+DEEP_WATER_REVIEW;                                                     14
+DATE_ISSUE;MISSING_DEPTH;                                              10
+LAND_INTERSECTION;DATE_ISSUE;                                           4
+LAND_INTERSECTION;DATE_ISSUE;MARINE_HABITAT_REVIEW;                     4
+
+Scores are provisional screening indicators.
+They are not scientifically validated probabilities.
+No database records were modified or deleted.

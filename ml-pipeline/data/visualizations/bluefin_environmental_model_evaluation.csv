@@ -1,0 +1,29 @@
+category,metric,value,interpretation
+Clustering,Silhouette Score,0.6479,Measures separation between the two environmental clusters.
+Clustering,Cluster 1 observations,154.0,90.06% of complete observations.
+Clustering,Cluster 0 observations,17.0,9.94% of complete observations.
+Environmental Analysis,sea_surface_temperature Cluster 0 mean,29.14,Cluster 0 median: 29.1500
+Environmental Analysis,sea_surface_temperature Cluster 1 mean,25.8021,Cluster 1 median: 26.1300
+Environmental Analysis,chlorophyll_a Cluster 0 mean,3.5061,Cluster 0 median: 2.5991
+Environmental Analysis,chlorophyll_a Cluster 1 mean,0.2026,Cluster 1 median: 0.1497
+Stability,Stability test runs,50.0,Number of valid resampling experiments.
+Stability,Average ARI,1.0,Average agreement with baseline clustering.
+Stability,Minimum ARI,1.0,Lowest agreement across resampling experiments.
+Stability,Maximum ARI,1.0,Highest agreement across resampling experiments.
+Stability,ARI standard deviation,0.0,Variation in agreement across experiments.
+Statistical Validation,sea_surface_temperature adjusted p-value,7.3492756160190495e-06,Significant difference detected.
+Statistical Validation,sea_surface_temperature rank-biserial correlation,0.6853,Measures direction and magnitude of distribution difference.
+Statistical Validation,chlorophyll_a adjusted p-value,3.1635046819737477e-11,Significant difference detected.
+Statistical Validation,chlorophyll_a rank-biserial correlation,0.9977,Measures direction and magnitude of distribution difference.
+Geographic Analysis,Cluster 0.0 average latitude,16.6274,Mean latitude of observations.
+Geographic Analysis,Cluster 0.0 average longitude,43.9829,Arithmetic mean longitude; interpret cautiously across the date line.
+Geographic Analysis,Cluster 0.0 observations,17.0,Number of geographic observations.
+Geographic Analysis,Cluster 1.0 average latitude,9.0329,Mean latitude of observations.
+Geographic Analysis,Cluster 1.0 average longitude,-22.3669,Arithmetic mean longitude; interpret cautiously across the date line.
+Geographic Analysis,Cluster 1.0 observations,154.0,Number of geographic observations.
+Species Distribution,Cluster 0: Katsuwonus pelamis,6.0,Number of observations for this species.
+Species Distribution,Cluster 0: Sardinella longiceps,10.0,Number of observations for this species.
+Species Distribution,Cluster 0: Thunnus albacares,1.0,Number of observations for this species.
+Species Distribution,Cluster 1: Katsuwonus pelamis,71.0,Number of observations for this species.
+Species Distribution,Cluster 1: Sardinella longiceps,1.0,Number of observations for this species.
+Species Distribution,Cluster 1: Thunnus albacares,82.0,Number of observations for this species.

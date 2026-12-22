@@ -1,0 +1,18 @@
+BLUEFIN SPECIES ENVIRONMENTAL ANALYSIS
+=======================================================
+
+Total observations: 171
+Total species: 3
+
+     scientific_name  observation_count  mean_sst  median_sst  min_sst  max_sst  mean_chlorophyll  median_chlorophyll  min_chlorophyll  max_chlorophyll  sst_range  chlorophyll_range      sample_size_warning
+   Thunnus albacares                 83 25.773373       26.27    11.28    31.68          0.227700            0.152429         0.044743         2.513882      20.40           2.469139 Relatively larger sample
+  Katsuwonus pelamis                 77 26.142727       25.92    18.45    31.00          0.543656            0.149666         0.043573        13.207385      12.55          13.163812 Relatively larger sample
+Sardinella longiceps                 11 28.793636       29.12    26.82    31.00          2.731755            2.494243         0.450745         5.452907       4.18           5.002162          Low sample size
+
+SCIENTIFIC LIMITATIONS
+----------------------------------------
+1. The analysis uses presence-only fish observations.
+2. Environmental measurements are available for only a small subset of all observations.
+3. Species sample sizes are unequal.
+4. Observed environmental ranges do not establish species habitat preferences.
+5. Further spatial and temporal validation is needed before predictive modelling.

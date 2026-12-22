@@ -1,0 +1,5 @@
+,sea_surface_temperature,sea_surface_temperature,sea_surface_temperature,sea_surface_temperature,sea_surface_temperature,sea_surface_temperature,chlorophyll_a,chlorophyll_a,chlorophyll_a,chlorophyll_a,chlorophyll_a,chlorophyll_a
+,count,mean,median,std,min,max,count,mean,median,std,min,max
+environmental_cluster,,,,,,,,,,,,
+0,17,29.14,29.15,1.2448142431704416,26.82,31.0,17,3.506129496237811,2.5991454124450684,2.753150767207501,1.56839919090271,13.207385063171388
+1,154,25.802142857142858,26.13,3.260132914465503,11.28,31.68,154,0.20263467850042624,0.1496661603450775,0.19521508227368614,0.0435730889439582,1.743871808052063

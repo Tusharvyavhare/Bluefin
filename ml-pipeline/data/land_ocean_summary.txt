@@ -1,0 +1,12 @@
+BLUEFIN LAND/OCEAN VALIDATION REPORT
+====================================
+Total observations: 19954
+Land intersections: 5415
+Ocean candidates: 14539
+Invalid coordinates: 0
+
+IMPORTANT:
+LAND_INTERSECTION means the point intersects a land polygon.
+OCEAN_CANDIDATE is not confirmed marine habitat.
+INVALID_COORDINATES includes missing or out-of-range coordinates.
+No database records were modified or deleted.
