@@ -1,0 +1,6 @@
+,latitude,latitude,latitude,latitude,longitude,longitude,longitude,longitude,depth_m,depth_m,depth_m,depth_m,observation_month,observation_month,observation_month,observation_month,sea_surface_temperature,sea_surface_temperature,sea_surface_temperature,sea_surface_temperature,chlorophyll_a,chlorophyll_a,chlorophyll_a,chlorophyll_a
+,count,mean,median,std,count,mean,median,std,count,mean,median,std,count,mean,median,std,count,mean,median,std,count,mean,median,std
+scientific_name,,,,,,,,,,,,,,,,,,,,,,,,
+Chlorurus microrhinos,300,-12.329,-16.64,10.829,300,134.771,146.009,60.872,0,,,,300,5.78,6.0,3.378,0,,,,1,0.453,0.453,
+Katsuwonus pelamis,300,6.58,5.959,21.382,300,29.152,41.308,114.009,9,2.0,2.0,0.866,295,6.776,8.0,2.784,96,25.974,26.13,3.356,88,0.547,0.149,1.581
+Thunnus albacares,319,10.741,11.998,20.778,319,-38.11,-77.403,86.47,30,84.583,16.25,269.623,310,6.687,7.0,3.565,105,25.32,26.16,4.257,95,0.296,0.152,0.627

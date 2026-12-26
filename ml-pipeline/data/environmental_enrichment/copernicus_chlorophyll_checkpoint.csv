@@ -1,0 +1,161 @@
+observation_id,latitude,longitude,observation_date,chlorophyll_a,unit,dataset,variable,grid_resolution,returned_latitude,returned_longitude,status,error_message,source
+098cb28d-afa6-4f1e-a65c-749f2681fd68,-44.6387,-176.9812,1998-10-20,0.2870536148548126,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+2abb5489-ae00-49cf-a598-81d64da39421,-46.737,166.1637,2003-12-07,0.4045403897762298,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+613e97fe-461b-4864-a762-fa86b0ba0876,58.08365,6.9606919999999946,2026-08-26,,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,MISSING_GRID_VALUE,,
+142b5bea-2aee-4718-8237-c320f7eb4de5,-45.083333,-65.783333,2005-02-13,1.67212975025177,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+2310d8a2-0081-4248-a332-f2a9a0ffab82,-44.004,-64.406,2011-08-02,0.7917338609695435,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+5678cefa-6707-48de-a51e-5ead6fd577c9,15.008719,145.58698200000003,2025-08-26,,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,MISSING_GRID_VALUE,,
+983af09f-477c-49b6-8a6f-4e39bcc7513d,-24.11287,152.71011099999998,2026-08-18,0.1659274846315384,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+386319c2-680b-4b28-b59f-2e5d4e5ac6c6,60.5402,1.2212000000000105,2026-02-22,0.3636254966259002,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+66e86d66-5353-4833-8afa-dff21cbf70fe,-42.8,179.71000000000004,2010-06-26,0.2412817478179931,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+66fc1ee9-7a10-4ee7-abbc-a3c869395d08,-19.8178,116.74329999999998,2017-10-22,0.2074944376945495,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+cbeecfe9-b78c-46e9-9f87-f06925d9cf00,57.526,1.100999999999999,2026-01-26,0.5959456562995911,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+24192646-f7f8-4fdd-bbf2-93345014cfcc,55.6703,5.635699999999986,2026-01-17,0.8647274971008301,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+480320d9-91c0-4bba-8bf4-623665de4cf0,47.005561,-124.603347,2025-06-22,1.881377339363098,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+4efdd92f-045f-436b-8386-2b6a6f1b27bf,43.8,-9.5,2001-06-04,0.5271059274673462,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+836b0db8-431c-43fa-9a6e-36ba2a1b0015,9.462203,99.931629,2024-10-17,,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,MISSING_GRID_VALUE,,
+826397be-48c8-49af-a526-3985987f7ffd,-34.05981,24.19458,2015-01-17,15.830533981323242,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+d4359d82-253c-49ce-89d8-78be4c42613a,-44.07,-61.09,2006-02-08,0.7886680364608765,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+31484ce1-17f3-4610-8b2e-b06ca1a867c0,-46.5808,166.2375,2004-12-19,0.2793298959732055,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+a99093ec-6135-4106-ab37-4f82a84fb00b,-43.71652,146.31137,2021-03-20,1.16588032245636,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+246c82e3-a2ec-47fe-8191-48b5e6c6ce1d,-42.792,179.9332,2002-07-13,0.1638380885124206,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+9994c9c4-b22a-456c-81eb-6093d849f812,-45.200275,170.247728,2026-01-01,,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,MISSING_GRID_VALUE,,
+aa17400e-bb5a-4796-a944-79983496e9c0,-20.042,117.4547,2017-10-18,0.3064287304878235,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+7cb46b50-4801-4dd7-860c-0dae92b1adb9,11.19643,-60.796130000000005,2009-03-15,0.3776562213897705,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+81af4fc1-fcc6-41a5-ab71-f1a19fc84d52,1.305455,103.94235300000004,2023-11-08,,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,MISSING_GRID_VALUE,,
+f25fcd90-94d5-420d-b03e-c1071c563751,-0.587622,130.62744299999997,2023-10-18,0.1963305473327636,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+152eab45-dbb0-485f-b65c-59d1ce4d4a20,57.1856,11.659400000000003,2026-01-29,4.493631362915039,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+2a1111b7-1bf7-484d-85fc-0d03b42e0480,17.957,-67.073,2013-06-15,0.2298326343297958,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+5d83bc9e-0d25-48b9-8ecf-f80d2a0ade7b,38.037556,-122.304047,2025-03-17,3.103748083114624,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+e1dc66c0-666d-47e8-bcf2-741b3abde73c,16.802,-88.082,2007-01-12,0.3105076253414154,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+02c3cb99-c147-4cc7-9aa3-928f826ab2a7,-16.532334,146.01238999999998,2026-03-18,0.4530176520347595,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+7ee598d8-0a0a-42a2-b24e-71d8301d0285,36.634633,-121.918929,2024-06-24,2.217125415802002,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+4ce98e0a-4e1b-4cd5-9a53-629a1f98378a,-34.05281,23.887370000000004,2014-02-24,1.4664092063903809,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+eed4803e-f4f3-47fa-8d5d-2777a18704bb,-55.986667,-70.193333,2022-05-10,0.1798765212297439,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+2001183a-bca8-441f-87ea-f0e661bb7def,51.002217,-135.015618,2022-03-07,0.2514457404613495,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+ec0b4ae8-0588-403e-9331-15f704d2059d,11.1964,-60.7961,2009-03-15,0.3776562213897705,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+bc26356f-f261-4f6e-91e1-42e82a589617,-45.300187,166.99690299999995,2026-11-12,0.6175070405006409,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+a159cd79-2f54-43f5-89c1-5a5e7d981dd5,37.233582,-122.448375,2026-02-03,5.2755303382873535,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+2ba26742-66b0-44d7-81bf-708eb15d283b,-10.438775,105.654673,2025-10-12,0.0932414010167121,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+969d8717-adca-47a8-84d0-9ff3edfcc229,26.287958,-95.061959,2025-11-22,0.2098194658756256,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+7cdcb27c-d1ad-411e-b2e9-a95ec011cbbb,-20.060977,148.95621800000004,2026-05-05,0.4522310793399811,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+779a93c2-d20f-4fca-950f-777a334e0430,-46.925468,168.130808,2025-12-28,0.5219894647598267,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+1528e2b7-d793-407c-80c9-78bf170879fd,-44.0508,176.829,1999-01-26,0.3323241472244262,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+bf43f422-7b70-4616-8def-c4117c73b1f0,-24.579833,-44.279833,2019-09-26,0.189834862947464,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+692c7e76-c568-4faa-9d15-f9b4225c61e2,51.97,3.830000000000013,2000-06-21,1.376818299293518,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+ed93c0f2-130f-4714-8ffe-0933e73c2661,-17.11151,179.09373900000003,2026-06-01,0.2759342789649963,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+2a454d98-b379-42ca-8b82-c41f71229350,32.851668,-117.265057,2026-07-11,0.4061728715896606,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+466bd624-3dc0-4d4e-b039-6b51e55825bd,-19.149153,146.870293,2026-06-06,,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,MISSING_GRID_VALUE,,
+c3e5a975-25a5-4780-8a43-6a510b22461e,-43.75114,146.378,2021-03-18,0.4684929847717285,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+a8aee462-b1f8-412b-a41b-2b279031c97c,-32.44311,152.59947,2018-04-09,4.608625888824463,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+19e55edb-bbd4-425c-9963-d0acebb5907f,-23.506,-45.03399999999999,2008-12-11,0.6493617296218872,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+4792f8c3-e28c-41a8-8828-a43db885b09d,10.730112,-74.423188,2020-02-26,,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,MISSING_GRID_VALUE,,
+ebbd19fb-d6a9-4cec-a690-b1601d463779,-41.86776,148.31084999999996,2016-10-14,0.8917145133018494,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+248a7130-f377-4219-95f9-fded404b9345,-35.192638,174.298228,2025-09-06,0.8322058916091919,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+09634c48-fda6-41a2-ac1a-3a4479c03e62,-40.001167,168.37266699999998,2018-07-06,0.1302236169576645,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+e8421559-8636-4b02-8979-4247f898c2c2,-45.05,-65.766667,2005-02-15,1.6892355680465698,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+a009ba01-1073-4c55-b2f8-bf2940d4d14a,43.748436,7.485173000000003,2026-01-24,0.178967997431755,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+044c3160-929f-47dd-9982-f598b3a250cc,-40.45771,148.62738000000002,2012-08-10,0.4182681143283844,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+bb63187c-3117-4641-ae92-20e24b010a7b,-23.442993,151.90677700000003,2026-09-23,0.1249298304319381,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+f4ffe3e7-ae63-4e41-8d51-f90e80d0b123,-43.605626,172.85315100000005,2026-03-15,2.3923990726470947,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+2dfd5cb0-2b95-4b9c-8098-33df2d3f60ae,20.241827,-87.050977,2026-01-25,0.1255019307136535,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,
+c46c4665-e09e-457e-a590-d2893a188a96,-43.8483,176.00530000000003,1998-01-15,0.6601089835166931,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+c7819d1d-530a-40ca-ad3c-e7855ae7344a,41.675618,2.793239,1998-04-28,,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,MISSING_GRID_VALUE,,Copernicus Marine
+6a78e160-2d76-4735-9203-788d8980e121,-44.5922,-177.4493,1998-10-10,0.24074581265449524,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+49f22797-48ab-4281-a41e-6f4298460160,-43.7885,177.84069999999997,1999-01-15,0.2988636791706085,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+c76f22b7-e1d6-4db4-aec6-47c8eef861d3,-43.1832,174.2425,1999-01-20,0.17291806638240814,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+49cb5fe4-293c-4cea-bd09-c5dab3e25c1b,-43.2133,174.40729999999996,1999-01-21,0.18834899365901947,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+7f2cd3e7-e604-495d-943d-3334e772779b,41.675618,2.793239,1999-06-21,,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,MISSING_GRID_VALUE,,Copernicus Marine
+5e97ae2a-e34e-4d3d-ac2b-1a662a665f9c,-42.5272,170.01670000000001,1999-09-07,0.5193739533424377,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+969cefc2-d01d-4ca5-a577-b1950e06725d,-43.1175,-179.6137,1999-12-29,0.4284515678882599,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+da32bd5f-dd4c-4c89-810f-e3c00f279594,-41.683076,173.69773799999996,1999-12-31,,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,MISSING_GRID_VALUE,,Copernicus Marine
+6395acb2-eaf9-40b1-97a5-793e51d31b63,-44.1417,173.40120000000002,1999-12-31,0.44451943039894104,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+306fbcb6-fc05-4a48-b458-126e10e010fa,-41.336,170.5655,2000-07-01,0.16870766878128052,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+8b7da680-ce1e-4f38-85cf-8ad0e57a920f,-41.2912,170.4798,2000-07-04,0.24022169411182404,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+5e4cf4ac-57d1-42a7-b1d7-e147a9f8befe,-42.954,169.68849999999998,2000-08-01,0.18480119109153748,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+d69b9481-2b45-410b-983c-51ff75572cba,-41.5557,170.40819999999997,2000-08-04,0.1521105021238327,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+2275c65d-d4e2-4ae0-861e-e543909cb08c,-42.9233,169.75919999999996,2000-08-13,0.21622730791568756,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+df1e24b4-13b8-4334-b3b3-09a62e8b392e,-42.7588,169.8132,2000-08-14,0.27657753229141235,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+b1c365fc-0dca-45d5-9051-27e77185b983,-48.8393,166.4217,2000-12-10,0.7727461457252502,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+81f2c312-d61c-46c6-b389-c8b42c7d5ad3,-43.4327,-179.1827,2001-01-09,0.4149671792984009,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+af38054e-bc22-483d-99c9-8ff21621de82,-53.2913,171.05129999999997,2001-11-27,0.16520240902900696,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+57533430-4ed9-4c05-8c1d-e1ff2cdc4f46,-43.1492,174.3327,2002-01-18,0.3231072425842285,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+0613b51f-799b-4200-b748-19b0c98c955a,-42.9893,175.9187,2002-01-21,0.26407182216644287,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+3c90681c-f73d-4a4c-8810-02f6fb558868,-43.1398,-178.7673,2002-01-24,0.2712134122848511,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+0f45fad5-ff12-4c1f-a2b9-c73a1df8c4be,-43.0083,-178.3825,2002-01-24,0.29925480484962463,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+63b51a38-b04f-4603-938a-72655db7f63a,33.383,-118.4,2002-03-01,,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,MISSING_GRID_VALUE,,Copernicus Marine
+af845328-f01f-4ca1-925e-dbae5bc5506f,31.428889,130.19694500000003,2002-04-02,2.2855567932128906,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+4cb91cbd-b7c3-4add-b2a3-485d5418c7bf,-42.756,-179.977,2002-07-04,0.20942676067352295,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+8ebc2681-541a-4fdf-b3ab-7f927b58a0f9,-42.8572,179.12779999999998,2002-07-05,0.2388887256383896,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+178c7948-1afa-41e9-82e5-b279d7be4f92,-41.4685,174.81399999999996,2002-07-28,0.29916441440582275,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+e8ed52d4-654b-494d-8d35-ebd60cd337e5,-46.531,166.25779999999997,2002-12-12,0.42164111137390137,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+382869b8-9ed8-4f10-92e0-2a1786dc7c03,58.1005,-6.259700000000009,2002-12-13,,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,MISSING_GRID_VALUE,,Copernicus Marine
+4c5cb2c7-0c4e-4652-94da-0ae50456ddac,-46.5713,166.38279999999997,2002-12-19,0.27544286847114563,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+1c17e90b-62a8-4aa0-aa35-7c72d2b9ca91,-43.0805,179.96699999999998,2003-01-01,0.7327681183815002,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+d323256e-2190-420a-999e-00ceb8427b04,-42.9608,-177.9282,2003-01-03,0.3678763806819916,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+ecf8513f-5165-4008-aaa0-716baa802434,-43.2787,-176.9418,2003-01-04,0.6751062273979187,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+021734ca-f7b8-4dc7-b388-f6cfc8d1f496,-38.117,147.75,2003-01-08,0.36165866255760193,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+9371f6b1-51e4-4c8a-92e5-71841637f545,-37.05,150.0,2003-01-08,0.24498909711837769,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+3c3d7198-e47b-4dea-adda-b6c025daf76b,-43.634,175.695,2003-01-16,0.4416731297969818,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+ce511a4a-a621-4c18-ae63-6f715881de96,54.8904,-3.5529999999999973,2003-02-08,6.75293493270874,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+ea8640b2-b6ab-4ba2-af3f-b37656076d56,-46.5683,166.5387,2003-12-07,0.516780436038971,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+caf5d030-a4bd-493b-8cb6-90df40d2c42b,-46.5078,166.34770000000003,2003-12-07,0.5236029624938965,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+521bf338-523d-45fa-aeaf-08a121458916,-42.9765,179.2933,2003-12-29,1.0590604543685913,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+e3516e38-ad17-4e27-833e-367565194174,41.323,2.9180000000000064,2004-05-12,0.430888831615448,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+7056ade1-b529-440d-b8d9-9e5052d6a403,-52.506668,-58.82833500000001,2004-06-01,0.2518914043903351,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+75c4a814-2f8a-4d09-9e86-99259dfa137d,-52.513967,-58.752667,2004-06-01,0.25346654653549194,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+97d7d1b3-d43f-4220-b270-f664996647f0,-33.6,26.900000000000006,2004-09-25,,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,MISSING_GRID_VALUE,,Copernicus Marine
+20840cb2-4f01-4d45-b335-327d5f38da8f,-46.8198,166.89480000000003,2004-12-18,0.25401735305786133,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+9dfc6e7d-dac2-4bd6-8cc7-da98df6b64d9,-43.4263,174.40229999999997,2005-01-17,0.695743203163147,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+7115804c-5867-4629-9f04-f2693af436a0,-45.15,-66.083333,2005-02-03,0.9559730887413025,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+c9dd7bf6-4acf-4b41-86c5-6f821c2a2cba,-45.083333,-65.8,2005-02-03,1.914915680885315,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+5cc2f20b-9c1a-4a39-9b46-a08d53ebf2c0,-45.133333,-66.2,2005-02-03,1.0479192733764648,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+0bafd585-607b-481d-a60e-a6aba3d661cb,-45.083333,-65.666667,2005-02-03,1.2764097452163696,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+b2e3d031-104e-49aa-a011-fad61649699a,-45.066667,-65.783333,2005-02-03,1.6668719053268433,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+1ed500c2-217b-4bc5-b3e8-440812a22845,-45.083333,-65.633333,2005-02-03,1.2764097452163696,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+73c6c7a6-5edd-4823-a02c-07478266266a,-45.15,-66.116667,2005-02-03,0.9559730887413025,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+d1a31ee7-0d7e-41ca-a23a-c56176bde50c,-45.1,-65.783333,2005-02-03,1.4675877094268799,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+4c109bfe-c5f9-4baf-9092-a89c0f3976bd,-45.083333,-65.666667,2005-02-04,1.4109143018722534,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+63266f03-dbbf-4bc3-81af-653662165a08,-45.083333,-65.783333,2005-02-04,2.2130227088928223,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+09082cde-0587-4a48-bb2a-20d474b1b525,-45.083333,-65.816667,2005-02-04,2.1649134159088135,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+1a86251a-0946-4248-81b3-c6e0d3479035,-45.083333,-65.65,2005-02-04,1.4109143018722534,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+01e53d0f-715f-4a3a-acb5-73c9316f160f,-45.083333,-65.633333,2005-02-04,1.4109143018722534,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+04c80c88-2621-4a74-9376-6ee1b14ff644,-45.05,-65.766667,2005-02-05,2.102782726287842,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+dcaea520-760d-4c20-ae70-e8403100eef8,-45.083333,-65.7,2005-02-05,1.498328447341919,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+c3cd2362-3ca5-4ee7-83d3-8cc4ef1d5f5b,-45.083333,-65.816667,2005-02-05,2.050290822982788,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+9af45d93-97da-4b76-99fa-a78d130f335b,-45.1,-65.85,2005-02-05,1.5214289426803589,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+f211482d-7ed4-4d60-83a1-61825cedbcd9,-45.083333,-65.616667,2005-02-06,1.3895149230957031,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+6d7e0877-c478-4124-aa9c-c62e91c551bf,-45.05,-65.766667,2005-02-06,2.274587869644165,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+0fe2797e-c8ef-4043-b4f2-9a9afa25a1ff,-45.033333,-65.766667,2005-02-06,,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,MISSING_GRID_VALUE,,Copernicus Marine
+b3805a51-7b52-4b9b-a92f-7ad72c665ab3,-45.1,-65.833333,2005-02-06,1.0603989362716675,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+1066e39f-fd57-46e6-8f73-2e9972e65cfd,-45.083333,-65.833333,2005-02-06,2.095566749572754,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+e3fdc335-fc1a-4d99-8cef-013da06f9ebe,-45.083333,-65.816667,2005-02-06,2.129392385482788,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+4825a870-aa69-43b7-9985-11958bfaca5e,-45.1,-65.683333,2005-02-10,1.4613988399505615,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+11b403b3-ca70-4227-9f93-3a5dd079fa31,-45.083333,-65.783333,2005-02-10,1.456141471862793,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+fdecab8d-4d36-4222-83d0-35b09c200cb3,-45.083333,-65.716667,2005-02-10,1.4611213207244873,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+301bdabb-745c-461a-a3d2-9d9d3e281ae7,-45.1,-65.9,2005-02-10,1.445600152015686,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+dc9dc0d6-b136-472b-8b37-1570bced819a,-45.1,-65.716667,2005-02-10,1.5504992008209229,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+0cef9ecc-b450-4db2-b061-ff024e62d610,-45.033333,-65.766667,2005-02-10,,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,MISSING_GRID_VALUE,,Copernicus Marine
+35332fce-9eb1-4485-8d76-10314d849966,-45.083333,-65.816667,2005-02-10,1.3745126724243164,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+142e25dd-88ee-444e-8af0-90a490720925,-45.083333,-65.766667,2005-02-10,1.456141471862793,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+41162631-be38-4a2c-b79d-b1c91149b13d,-45.083333,-65.8,2005-02-11,1.3300575017929077,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+5b698aec-77d0-4ec4-afea-aa6469914bc8,-45.083333,-65.816667,2005-02-11,1.3300575017929077,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+2bdd6dba-5bf6-43ed-8583-e0946123c74c,-45.033333,-65.766667,2005-02-11,,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,MISSING_GRID_VALUE,,Copernicus Marine
+de3b64e1-c705-461c-93fa-5cf735bf3d12,-45.083333,-65.783333,2005-02-11,1.2785885334014893,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+fde35878-065c-4a9d-99f9-09f840193cd1,-45.1,-65.816667,2005-02-12,1.5853384733200073,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+15f9916f-a295-43f8-8696-0a2664563f47,-45.083333,-65.7,2005-02-12,1.3524813652038574,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+643a0e4e-6832-4433-a514-eac7891eb11e,-45.083333,-65.716667,2005-02-12,1.3680245876312256,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+a605445c-8d7c-4f88-911e-5c007d731fa8,-45.083333,-65.816667,2005-02-12,1.3721712827682495,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+0531f5d6-3da0-40ca-835c-c65fa05aca24,-45.05,-65.766667,2005-02-12,1.4101636409759521,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+a7c6b2d9-8940-4640-89fb-f99a83a59b5f,-45.1,-65.783333,2005-02-12,1.6148253679275513,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+dfe2d28f-4dd3-42d4-9ae6-e5cfdd5b2bea,-45.1,-65.9,2005-02-12,1.4653855562210083,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+323a1e38-adaf-4ba3-b868-99cc9db6de58,-45.083333,-65.85,2005-02-12,1.4031901359558105,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+c97ba1a2-45ab-4c47-b222-cdce757731d4,-45.083333,-65.866667,2005-02-12,1.4031901359558105,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+3a9d6d39-b3cd-4afd-8ad4-e436ac8e4031,-45.083333,-65.833333,2005-02-12,1.4031901359558105,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+26869705-1925-4f1e-8f17-ffcfeb34f021,-45.083333,-65.683333,2005-02-13,1.7161394357681274,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+9ccce88d-c532-4318-9784-d6ba711cb8eb,-45.083333,-65.716667,2005-02-13,1.750537633895874,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+e3a341b9-9ee1-47f6-aa9b-b29255552eb8,-45.083333,-65.8,2005-02-13,1.6543402671813965,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+681f8519-3276-4c2b-b00b-3e046060eff6,-45.1,-65.8,2005-02-13,1.5639315843582153,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+3ec2923a-70aa-4d2f-9854-6bcab329d3f8,-45.05,-65.75,2005-02-13,1.67212975025177,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+d0a14160-81c0-4005-9549-d5d87182466b,-45.083333,-65.7,2005-02-13,1.7161394357681274,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine
+1012bc53-8ec4-4d93-835f-d23dde72d894,-45.083333,-65.833333,2005-02-13,1.6714292764663696,mg m-3,cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D,CHL,4 km,,,SUCCESS,,Copernicus Marine

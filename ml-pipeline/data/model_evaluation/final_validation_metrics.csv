@@ -1,0 +1,4 @@
+validation,accuracy,balanced_accuracy,macro_f1
+Random 5-Fold Cross Validation,0.655462,0.706454,0.653709
+Spatial Validation,0.4489184,0.44936740000000003,0.3791162
+Temporal Holdout,0.514286,0.641414,0.64155

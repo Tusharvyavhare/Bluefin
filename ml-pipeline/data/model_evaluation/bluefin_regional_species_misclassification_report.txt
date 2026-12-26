@@ -1,0 +1,59 @@
+BLUEFIN REGIONAL SPECIES MISCLASSIFICATION ANALYSIS
+======================================================================
+
+Dataset records: 19954
+Prediction records: 19954
+Records with valid coordinates: 19954
+Overall accuracy: 46.80%
+
+WORST GEOGRAPHIC REGIONS
+----------------------------------------------------------------------
+ latitude_band  longitude_band    region  records  correct  incorrect  accuracy  error_rate
+            50            -130 50 / -130      254       36        218 14.173228   85.826772
+            40               0    40 / 0      849      162        687 19.081272   80.918728
+            30            -130 30 / -130     1328      292       1036 21.987952   78.012048
+            60             -10  60 / -10      240       69        171 28.750000   71.250000
+             0             100   0 / 100      114       35         79 30.701754   69.298246
+           -20             140 -20 / 140      451      139        312 30.820399   69.179601
+            20            -160 20 / -160      314       97        217 30.891720   69.108280
+            40              10   40 / 10      193       64        129 33.160622   66.839378
+           -30             160 -30 / 160      213       73        140 34.272300   65.727700
+            20             120  20 / 120      224       78        146 34.821429   65.178571
+
+BEST GEOGRAPHIC REGIONS
+----------------------------------------------------------------------
+ latitude_band  longitude_band    region  records  correct  incorrect  accuracy  error_rate
+            50             -20  50 / -20      105      103          2 98.095238    1.904762
+           -50             -80 -50 / -80      205      200          5 97.560976    2.439024
+           -60             -80 -60 / -80      160      156          4 97.500000    2.500000
+           -20             110 -20 / 110      136      130          6 95.588235    4.411765
+            40             -10  40 / -10      171      160         11 93.567251    6.432749
+           -60             -70 -60 / -70      107       98          9 91.588785    8.411215
+           -40              20  -40 / 20      217      191         26 88.018433   11.981567
+           -40              10  -40 / 10      101       86         15 85.148515   14.851485
+            60              10   60 / 10      157      127         30 80.891720   19.108280
+           -50             -70 -50 / -70      553      437        116 79.023508   20.976492
+
+TOP REGIONAL ERROR CONTRIBUTORS
+----------------------------------------------------------------------
+           actual_species  incorrect_predictions
+      Sebastes atrovirens                    242
+              Coris julis                    226
+          Chromis chromis                    201
+          Diplodus sargus                    185
+        Sebastes melanops                    149
+          Serranus scriba                    143
+   Plectropomus leopardus                    136
+   Citharichthys sordidus                    133
+   Cebidichthys violaceus                    130
+  Anarrhichthys ocellatus                    128
+       Sebastes nebulosus                    127
+     Sebastes auriculatus                    118
+        Lethrinus lentjan                    104
+        Sebastes miniatus                    102
+      Acanthurus achilles                    100
+      Lethrinus atkinsoni                     92
+    Chlorurus microrhinos                     91
+   Bathygobius cocosensis                     91
+    Abudefduf bengalensis                     81
+Paralichthys californicus                     70

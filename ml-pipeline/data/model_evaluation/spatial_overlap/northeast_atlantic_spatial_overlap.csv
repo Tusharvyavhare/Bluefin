@@ -1,0 +1,7 @@
+group,species_a,species_b,records_a,records_b,median_nearest_distance_km,mean_nearest_distance_km,within_1km,within_5km,within_10km,within_25km
+NORTHEAST_ATLANTIC,Gadus morhua,Merlangius merlangus,300,300,0.0,29.341506407669804,181,182,182,203
+NORTHEAST_ATLANTIC,Gadus morhua,Hippoglossoides platessoides,300,300,0.0,12.930032471558667,242,242,244,261
+NORTHEAST_ATLANTIC,Merlangius merlangus,Clupea harengus,300,300,0.0,6.434220863434532,262,262,265,276
+NORTHEAST_ATLANTIC,Merlangius merlangus,Hippoglossoides platessoides,300,300,0.0,1.7463956884189944,270,270,280,297
+NORTHEAST_ATLANTIC,Clupea harengus,Hippoglossoides platessoides,300,300,0.0,13.710417713700696,199,199,203,236
+NORTHEAST_ATLANTIC,Gadus morhua,Clupea harengus,300,300,22.681167152817565,38.67741789372216,129,131,132,165

@@ -1,0 +1,4 @@
+group,species_a,species_b,records_a,records_b,median_nearest_distance_km,mean_nearest_distance_km,within_1km,within_5km,within_10km,within_25km
+AUSTRALIA_NEW_ZEALAND,Nemadactylus macropterus,Forsterygion varium,300,300,6.519738424145829,21.976400631352544,50,123,176,204
+AUSTRALIA_NEW_ZEALAND,Trachipterus trachypterus,Forsterygion varium,300,300,74.05063757543216,71.25698995627215,9,39,55,83
+AUSTRALIA_NEW_ZEALAND,Nemadactylus macropterus,Trachipterus trachypterus,300,300,424.6770003208611,4680.0242373623605,0,1,2,5

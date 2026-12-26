@@ -1,0 +1,350 @@
+latitude,longitude,observation_date,records,species_count,species,correct_predictions,incorrect_predictions
+-45.764796,166.545939,2024-01-18 10:41:00+00:00,2,2,Forsterygion varium | Nemadactylus macropterus,1,1
+-43.77309,146.3717,2021-03-18 15:52:52+00:00,4,2,Cyttus australis | Nemadactylus macropterus,0,4
+-43.75714,146.30063,2021-03-19 09:55:55+00:00,6,2,Cyttus australis | Nemadactylus macropterus,0,6
+-43.75114,146.378,2021-03-18 13:31:31+00:00,9,2,Cyttus australis | Nemadactylus macropterus,0,9
+-43.72562,146.20686,2021-03-21 14:30:30+00:00,2,2,Cyttus australis | Nemadactylus macropterus,0,2
+-43.71396,146.21357,2021-03-21 10:15:15+00:00,5,2,Cyttus australis | Nemadactylus macropterus,0,5
+-43.70727,146.21719,2021-03-21 08:44:44+00:00,6,2,Cyttus australis | Nemadactylus macropterus,0,6
+-43.70689,146.3001,2021-03-20 11:11:11+00:00,6,2,Cyttus australis | Nemadactylus macropterus,0,6
+-43.111667,169.04,2017-07-06 07:16:00+00:00,2,2,Hoplostethus atlanticus | Trachipterus trachypterus,1,1
+-43.110167,169.056667,2017-07-08 07:36:00+00:00,2,2,Hoplostethus atlanticus | Trachipterus trachypterus,1,1
+-42.864491,147.348379,2024-06-21 17:38:00+00:00,3,2,Cyttus australis | Nemadactylus macropterus,1,2
+-42.639334,-64.943524,2023-07-13 00:00:00+00:00,53,2,Merluccius hubbsi | Patagonotothen ramsayi,14,39
+-42.521487,-63.603018,2023-07-11 00:00:00+00:00,53,2,Merluccius hubbsi | Patagonotothen ramsayi,45,8
+-42.50833,-64.642164,2023-07-13 00:00:00+00:00,44,2,Merluccius hubbsi | Patagonotothen ramsayi,28,16
+-42.460769,-63.611578,2023-07-11 00:00:00+00:00,140,2,Merluccius hubbsi | Patagonotothen ramsayi,136,4
+-42.423546,-64.612384,2023-07-11 00:00:00+00:00,54,2,Merluccius hubbsi | Patagonotothen ramsayi,51,3
+-41.110295,148.473097,2023-07-24 00:00:00+00:00,4,2,Cyttus australis | Thyrsites atun,2,2
+-41.11028,148.46916,2023-07-24 00:00:00+00:00,4,2,Cyttus australis | Thyrsites atun,0,4
+-41.11,148.473,2023-07-24 00:00:00+00:00,2,2,Cyttus australis | Thyrsites atun,0,2
+-39.29805,148.65133,2023-07-04 00:00:00+00:00,4,2,Cyttus australis | Nemadactylus macropterus,0,4
+-39.293888,148.65639,2023-07-04 00:00:00+00:00,4,2,Cyttus australis | Nemadactylus macropterus,0,4
+-24.113974,152.708689,2026-10-11 08:20:00+00:00,2,2,Chlorurus microrhinos | Plectropomus leopardus,1,1
+-23.442519,151.909641,2026-09-20 17:02:00+00:00,2,2,Lethrinus atkinsoni | Plectropomus leopardus,1,1
+-23.439527,151.911143,2026-09-15 08:00:00+00:00,2,2,Chlorurus microrhinos | Plectropomus leopardus,1,1
+-23.439527,151.911143,2026-09-19 15:45:00+00:00,2,2,Chlorurus microrhinos | Plectropomus leopardus,1,1
+-22.496304,166.438052,2026-07-04 07:35:00+00:00,2,2,Lutjanus kasmira | Pomacanthus imperator,0,2
+-21.418817,114.892167,2021-02-26 07:00:00+00:00,27,2,Lethrinus lentjan | Nemipterus furcosus,13,14
+-20.447198,115.504045,2021-02-27 12:30:00+00:00,4,2,Lethrinus lentjan | Nemipterus furcosus,2,2
+-20.261911,57.366901,2026-08-14 00:00:00+00:00,2,2,Lutjanus kasmira | Pomacanthus imperator,1,1
+-20.233276,57.376076,2026-08-14 00:00:00+00:00,2,2,Lutjanus kasmira | Pomacanthus imperator,1,1
+-19.741562,149.182129,2026-05-07 10:55:00+00:00,4,2,Lethrinus atkinsoni | Plectropomus leopardus,0,4
+-19.304694,147.624098,2026-04-12 00:00:00+00:00,6,2,Abudefduf bengalensis | Plectropomus leopardus,0,6
+-19.3044,147.62,2026-06-04 10:30:00+00:00,2,2,Abudefduf bengalensis | Plectropomus leopardus,1,1
+-18.674468,146.54954,2026-05-16 00:00:00+00:00,3,2,Abudefduf bengalensis | Lethrinus lentjan,2,1
+-18.635591,146.49411,2026-04-29 10:00:00+00:00,2,2,Chlorurus microrhinos | Plectropomus leopardus,1,1
+-17.734817,146.404435,2026-11-08 08:41:00+00:00,6,2,Chlorurus microrhinos | Plectropomus leopardus,5,1
+-17.710944,146.386754,2026-11-06 09:36:00+00:00,2,2,Chlorurus microrhinos | Plectropomus leopardus,1,1
+-17.306649,119.370403,2021-03-02 09:15:00+00:00,2,2,Hoplostethus atlanticus | Lethrinus lentjan,1,1
+-17.30585,119.31218,2021-03-02 13:00:00+00:00,6,2,Lethrinus lentjan | Nemipterus furcosus,5,1
+-16.79514,146.263471,2026-05-04 13:46:00+00:00,2,2,Lethrinus atkinsoni | Plectropomus leopardus,0,2
+-16.758614,145.970214,2026-01-31 00:00:00+00:00,3,2,Abudefduf bengalensis | Chlorurus microrhinos,0,3
+-16.758614,145.970214,2026-01-31 13:32:00+00:00,3,2,Abudefduf bengalensis | Chlorurus microrhinos,0,3
+-16.758614,145.970214,2026-05-03 10:45:00+00:00,2,2,Chlorurus microrhinos | Lethrinus atkinsoni,1,1
+-16.733412,146.269573,2026-02-07 13:30:00+00:00,5,2,Chlorurus microrhinos | Lethrinus atkinsoni,0,5
+-16.516901,146.008805,2026-08-13 00:00:00+00:00,2,2,Chlorurus microrhinos | Lethrinus atkinsoni,1,1
+-16.384143,145.561354,2026-05-01 04:50:00+00:00,6,2,Abudefduf bengalensis | Plectropomus leopardus,2,4
+-16.38401,145.559865,2026-05-01 15:32:00+00:00,2,2,Abudefduf bengalensis | Plectropomus leopardus,1,1
+-10.36459,132.73227,2020-11-06 07:30:30+00:00,2,2,Lethrinus lentjan | Nemipterus furcosus,1,1
+-10.36426,132.68527,2020-11-04 08:28:28+00:00,2,2,Lethrinus lentjan | Nemipterus furcosus,1,1
+-10.3633,132.65718,2020-11-04 08:41:41+00:00,2,2,Lethrinus lentjan | Nemipterus furcosus,1,1
+-10.3545,132.76409,2020-11-06 07:47:47+00:00,2,2,Lethrinus lentjan | Nemipterus furcosus,1,1
+-10.32608,132.79425,2020-11-05 08:29:29+00:00,2,2,Lethrinus lentjan | Nemipterus furcosus,1,1
+-10.31665,132.77845,2020-11-05 08:21:21+00:00,2,2,Lethrinus lentjan | Nemipterus furcosus,1,1
+-10.30523,132.78553,2020-11-05 07:38:38+00:00,2,2,Lethrinus lentjan | Nemipterus furcosus,1,1
+-10.29501,132.77731,2020-11-05 07:45:45+00:00,2,2,Lethrinus lentjan | Nemipterus furcosus,1,1
+-6.289982,176.311946,2026-05-21 10:40:00+00:00,4,3,Acanthurus achilles | Chlorurus microrhinos | Pomacanthus imperator,1,3
+-6.287594,176.312289,2026-09-25 14:50:00+00:00,3,2,Chlorurus microrhinos | Pomacanthus imperator,0,3
+-0.587303,130.307641,2026-03-13 16:42:00+00:00,3,2,Chlorurus microrhinos | Pomacanthus imperator,1,2
+-0.552122,130.674837,2026-06-14 09:00:00+00:00,2,2,Chlorurus microrhinos | Pomacanthus imperator,1,1
+3.7057,103.3351,2023-09-24 00:00:00+00:00,2,2,Lethrinus lentjan | Nemipterus furcosus,0,2
+3.75,103.5,2023-09-20 00:00:00+00:00,4,3,Aluterus monoceros | Lethrinus lentjan | Nemipterus furcosus,1,3
+6.10783,125.179,2022-02-08 00:00:00+00:00,2,2,Lethrinus atkinsoni | Lethrinus lentjan,1,1
+11.930892,79.787421,2025-02-17 00:00:00+00:00,2,2,Lethrinus lentjan | Thunnus albacares,0,2
+15.890834,-61.66057,2026-02-08 13:16:00+00:00,2,2,Melichthys niger | Scarus iseri,1,1
+16.49605,-85.904824,2026-02-10 11:25:00+00:00,2,2,Melichthys niger | Scarus iseri,1,1
+17.902937,-87.957585,2026-03-18 11:00:00+00:00,2,2,Melichthys niger | Scarus iseri,1,1
+17.902937,-87.957585,2026-03-18 12:00:00+00:00,2,2,Melichthys niger | Scarus iseri,1,1
+19.423447,-155.91154,2026-03-05 16:00:00+00:00,3,2,Acanthurus achilles | Melichthys niger,0,3
+19.480511,-155.933332,2026-11-28 17:03:00+00:00,2,2,Acanthurus achilles | Lutjanus kasmira,1,1
+19.703133,-156.051224,2026-03-04 09:00:00+00:00,3,2,Lutjanus kasmira | Melichthys niger,0,3
+20.175621,-155.9014,2026-04-18 10:18:00+00:00,2,2,Lutjanus kasmira | Melichthys niger,0,2
+20.632186,-156.495834,2026-06-10 15:24:00+00:00,3,2,Acanthurus achilles | Melichthys niger,2,1
+20.863321,121.978348,2026-02-27 01:23:00+00:00,2,2,Katsuwonus pelamis | Thunnus albacares,0,2
+22.792,121.193,2026-04-12 00:00:00+00:00,8,2,Katsuwonus pelamis | Thunnus albacares,0,8
+23.0987,121.38,2026-04-10 00:00:00+00:00,2,2,Katsuwonus pelamis | Thunnus albacares,1,1
+24.458538,118.074384,2026-08-30 23:59:00+00:00,2,2,Aluterus monoceros | Plectropomus leopardus,0,2
+25.00936,121.02516,2026-02-04 00:00:00+00:00,2,2,Abudefduf bengalensis | Bathygobius cocosensis,0,2
+25.03746,121.04752,2026-02-03 00:00:00+00:00,2,2,Abudefduf bengalensis | Bathygobius cocosensis,0,2
+25.0405,121.05039,2026-02-03 00:00:00+00:00,2,2,Abudefduf bengalensis | Bathygobius cocosensis,0,2
+28.693602,-96.662376,2025-04-04 00:00:00+00:00,2,2,Anchoa mitchilli | Cynoscion arenarius,1,1
+28.71551,-96.208721,2025-08-08 00:00:00+00:00,2,2,Anchoa mitchilli | Cynoscion arenarius,0,2
+28.737787,-96.401776,2025-08-09 00:00:00+00:00,2,2,Anchoa mitchilli | Cynoscion arenarius,1,1
+33.897533,-120.10075,2024-07-31 00:00:00+00:00,7,3,Anarrhichthys ocellatus | Citharichthys sordidus | Sebastes nebulosus,3,4
+33.9817,-119.6637,2024-07-31 00:00:00+00:00,4,2,Citharichthys sordidus | Sebastes nebulosus,2,2
+34.016083,-119.421833,2024-07-29 00:00:00+00:00,4,2,Citharichthys sordidus | Sebastes nebulosus,1,3
+34.017417,-119.438067,2024-07-30 00:00:00+00:00,6,3,Anarrhichthys ocellatus | Citharichthys sordidus | Sebastes nebulosus,3,3
+34.051483,-119.909667,2024-07-31 00:00:00+00:00,5,3,Anarrhichthys ocellatus | Citharichthys sordidus | Sebastes nebulosus,0,5
+34.466283,-120.116967,2024-07-26 00:00:00+00:00,12,3,Anarrhichthys ocellatus | Citharichthys sordidus | Sebastes nebulosus,1,11
+34.46835,-120.125183,2024-07-26 00:00:00+00:00,10,3,Anarrhichthys ocellatus | Citharichthys sordidus | Sebastes nebulosus,4,6
+34.759,-75.6012,2024-09-20 00:00:00+00:00,4,2,Aluterus monoceros | Rhomboplites aurorubens,2,2
+35.12801,25.742311,2026-04-08 00:00:00+00:00,3,2,Chromis chromis | Siganus rivulatus,2,1
+35.178059,-120.817733,2024-07-31 00:00:00+00:00,10,3,Anarrhichthys ocellatus | Citharichthys sordidus | Sebastes nebulosus,5,5
+35.18421,-120.825084,2024-07-31 00:00:00+00:00,6,3,Anarrhichthys ocellatus | Citharichthys sordidus | Sebastes nebulosus,3,3
+36.522225,-121.943542,2024-07-16 00:00:00+00:00,5,3,Anarrhichthys ocellatus | Citharichthys sordidus | Sebastes nebulosus,0,5
+36.523236,-121.928111,2026-06-21 12:00:00+00:00,2,2,Sebastes atrovirens | Sebastes melanops,0,2
+36.537439,-121.93567,2024-07-08 00:00:00+00:00,3,3,Anarrhichthys ocellatus | Citharichthys sordidus | Sebastes nebulosus,0,3
+36.559729,-121.944014,2024-07-22 00:00:00+00:00,6,3,Anarrhichthys ocellatus | Citharichthys sordidus | Sebastes nebulosus,2,4
+36.561121,-121.959761,2024-07-22 00:00:00+00:00,4,3,Anarrhichthys ocellatus | Citharichthys sordidus | Sebastes nebulosus,1,3
+36.566418,-121.970688,2024-06-25 00:00:00+00:00,11,5,Anarrhichthys ocellatus | Citharichthys sordidus | Sebastes atrovirens | Sebastes miniatus | Sebastes nebulosus,3,8
+36.566418,-121.970688,2024-06-26 00:00:00+00:00,11,5,Anarrhichthys ocellatus | Citharichthys sordidus | Sebastes atrovirens | Sebastes miniatus | Sebastes nebulosus,0,11
+36.566418,-121.970688,2024-07-10 00:00:00+00:00,5,3,Anarrhichthys ocellatus | Citharichthys sordidus | Sebastes nebulosus,2,3
+36.579645,-121.982468,2024-07-09 00:00:00+00:00,5,3,Anarrhichthys ocellatus | Citharichthys sordidus | Sebastes nebulosus,2,3
+36.630733,-121.91859,2024-06-25 00:00:00+00:00,101,5,Anarrhichthys ocellatus | Citharichthys sordidus | Sebastes atrovirens | Sebastes miniatus | Sebastes nebulosus,16,85
+36.634633,-121.918929,2024-06-24 00:00:00+00:00,49,5,Anarrhichthys ocellatus | Citharichthys sordidus | Sebastes atrovirens | Sebastes miniatus | Sebastes nebulosus,9,40
+36.634633,-121.918929,2024-06-25 00:00:00+00:00,43,5,Anarrhichthys ocellatus | Citharichthys sordidus | Sebastes atrovirens | Sebastes miniatus | Sebastes nebulosus,8,35
+36.636484,-121.921162,2024-06-24 00:00:00+00:00,90,5,Anarrhichthys ocellatus | Citharichthys sordidus | Sebastes atrovirens | Sebastes miniatus | Sebastes nebulosus,9,81
+36.63865,-121.921217,2026-10-25 21:14:00+00:00,2,2,Sebastes atrovirens | Sebastes melanops,0,2
+36.640454,-121.928734,2024-07-04 00:00:00+00:00,7,3,Anarrhichthys ocellatus | Citharichthys sordidus | Sebastes nebulosus,1,6
+36.721447,-3.727518,2026-01-02 09:17:00+00:00,4,3,Chromis chromis | Coris julis | Diplodus sargus,2,2
+36.789303,28.25565,2026-05-02 15:47:00+00:00,12,4,Chromis chromis | Coris julis | Serranus scriba | Siganus rivulatus,4,8
+36.793719,28.283689,2026-05-02 15:47:00+00:00,3,3,Coris julis | Diplodus sargus | Serranus scriba,0,3
+36.813112,-2.046668,2026-04-12 16:01:00+00:00,6,4,Chromis chromis | Coris julis | Diplodus sargus | Serranus scriba,2,4
+36.931361,-122.015336,2026-07-10 17:19:00+00:00,3,3,Sebastes auriculatus | Sebastes melanops | Sebastes miniatus,0,3
+36.971217,-122.000628,2026-04-05 13:51:00+00:00,2,2,Paralichthys californicus | Sebastes miniatus,0,2
+37.424464,-1.501261,2026-05-22 10:28:00+00:00,4,3,Chromis chromis | Coris julis | Diplodus sargus,1,3
+37.700738,23.372659,2026-04-20 12:24:00+00:00,2,2,Chromis chromis | Siganus rivulatus,1,1
+40.803738,-124.177284,2026-07-22 09:44:00+00:00,2,2,Sebastes auriculatus | Sebastes melanops,0,2
+40.937056,0.858597,2026-05-23 08:50:00+00:00,2,2,Coris julis | Serranus scriba,0,2
+41.720693,2.939717,2026-05-25 09:55:00+00:00,2,2,Chromis chromis | Diplodus sargus,0,2
+41.909648,8.643786,2026-05-29 18:20:00+00:00,3,2,Coris julis | Diplodus sargus,2,1
+41.916332,3.210098,2026-05-14 00:00:00+00:00,2,2,Coris julis | Diplodus sargus,1,1
+41.96059,3.230642,2026-04-18 09:01:00+00:00,2,2,Diplodus sargus | Serranus scriba,0,2
+42.007935,-70.553397,2023-07-22 00:00:00+00:00,2,2,Myoxocephalus octodecemspinosus | Urophycis chuss,1,1
+42.091211,19.089904,2026-04-19 15:46:00+00:00,2,2,Coris julis | Serranus scriba,1,1
+42.091211,19.089904,2026-05-31 17:00:00+00:00,2,2,Coris julis | Serranus scriba,0,2
+42.250334,3.180142,2026-05-14 10:03:00+00:00,2,2,Chromis chromis | Diplodus sargus,0,2
+42.344323,3.209826,2026-05-23 10:09:00+00:00,2,2,Chromis chromis | Coris julis,0,2
+42.345161,3.210677,2026-06-02 07:41:00+00:00,2,2,Chromis chromis | Symphodus melops,0,2
+42.384089,3.161055,2026-05-09 10:08:00+00:00,2,2,Diplodus sargus | Serranus scriba,1,1
+43.07918,5.760787,2026-05-01 10:35:00+00:00,4,4,Chromis chromis | Coris julis | Diplodus sargus | Serranus scriba,1,3
+43.080954,5.75864,2026-05-02 10:13:00+00:00,3,3,Chromis chromis | Coris julis | Serranus scriba,1,2
+43.157236,5.627716,2026-04-06 09:47:00+00:00,2,2,Chromis chromis | Coris julis,1,1
+43.172593,5.393222,2026-04-26 11:28:00+00:00,2,2,Chromis chromis | Coris julis,0,2
+43.172666,5.392858,2026-04-26 10:43:00+00:00,2,2,Coris julis | Diplodus sargus,0,2
+43.174514,5.379981,2026-04-25 11:34:00+00:00,3,2,Chromis chromis | Diplodus sargus,0,3
+43.176789,5.370196,2026-04-25 10:30:00+00:00,2,2,Diplodus sargus | Serranus scriba,0,2
+43.181409,5.391495,2026-05-25 10:09:00+00:00,2,2,Chromis chromis | Coris julis,0,2
+43.184418,5.389831,2026-04-26 23:51:00+00:00,3,3,Chromis chromis | Diplodus sargus | Serranus scriba,0,3
+43.184866,5.389355,2026-04-26 13:05:00+00:00,2,2,Coris julis | Diplodus sargus,0,2
+43.184894,5.389502,2026-04-26 13:56:00+00:00,2,2,Coris julis | Diplodus sargus,0,2
+43.209688,5.384571,2026-04-24 10:00:00+00:00,6,3,Chromis chromis | Coris julis | Diplodus sargus,0,6
+43.2717,5.32821,2026-05-02 10:40:00+00:00,2,2,Chromis chromis | Coris julis,0,2
+43.327918,5.10167,2026-03-23 16:39:00+00:00,2,2,Chromis chromis | Coris julis,0,2
+43.327918,5.10167,2026-03-23 16:42:00+00:00,2,2,Chromis chromis | Serranus scriba,0,2
+43.327918,5.10167,2026-03-23 17:17:00+00:00,2,2,Chromis chromis | Coris julis,0,2
+43.331277,5.24205,2026-05-23 15:26:00+00:00,2,2,Coris julis | Serranus scriba,0,2
+43.357473,5.291853,2026-05-24 00:00:00+00:00,4,4,Chromis chromis | Coris julis | Diplodus sargus | Serranus scriba,1,3
+43.523509,4.134154,2026-05-22 00:00:00+00:00,2,2,Diplodus sargus | Symphodus melops,0,2
+43.536843,3.973643,2026-05-16 11:16:00+00:00,2,2,Coris julis | Diplodus sargus,0,2
+43.748436,7.485173,2026-01-24 10:47:30+00:00,2,2,Coris julis | Diplodus sargus,1,1
+45.059426,13.672153,2026-05-28 10:00:00+00:00,3,3,Chromis chromis | Diplodus sargus | Serranus scriba,1,2
+48.861638,-125.10666,2026-08-09 13:10:00+00:00,8,3,Sebastes auriculatus | Sebastes melanops | Sebastes miniatus,4,4
+48.916009,-125.131169,2026-04-24 15:55:00+00:00,2,2,Sebastes melanops | Sebastes nebulosus,0,2
+48.950643,-125.155324,2026-04-17 16:57:00+00:00,2,2,Sebastes melanops | Sebastes nebulosus,0,2
+49.02131,-123.68626,2025-01-09 00:00:00+00:00,2,2,Anarrhichthys ocellatus | Sebastes auriculatus,0,2
+49.02131,-123.68626,2025-01-18 00:00:00+00:00,2,2,Anarrhichthys ocellatus | Sebastes auriculatus,0,2
+49.02131,-123.68626,2025-01-26 00:00:00+00:00,2,2,Anarrhichthys ocellatus | Sebastes auriculatus,0,2
+49.02131,-123.68626,2025-06-21 00:00:00+00:00,2,2,Anarrhichthys ocellatus | Sebastes auriculatus,0,2
+49.02131,-123.68626,2025-07-07 00:00:00+00:00,2,2,Anarrhichthys ocellatus | Sebastes auriculatus,0,2
+49.02131,-123.68626,2025-08-02 00:00:00+00:00,2,2,Anarrhichthys ocellatus | Sebastes auriculatus,0,2
+49.6198,0.0569,2026-01-31 15:32:00+00:00,5,2,Clupea harengus | Pleuronectes platessa,1,4
+50.1557,0.9691,2026-01-31 07:30:00+00:00,5,3,Clupea harengus | Merlangius merlangus | Pleuronectes platessa,2,3
+50.3049,1.1739,2026-01-30 13:35:00+00:00,9,3,Clupea harengus | Merlangius merlangus | Pleuronectes platessa,3,6
+50.4331,1.1577,2026-01-30 15:35:00+00:00,5,2,Merlangius merlangus | Pleuronectes platessa,0,5
+50.5981,1.5221,2026-01-30 10:15:00+00:00,6,2,Clupea harengus | Merlangius merlangus,0,6
+51.42746,3.717543,2026-01-11 00:00:00+00:00,4,2,Clupea harengus | Merlangius merlangus,0,4
+51.427463,3.717713,2026-01-21 00:00:00+00:00,3,2,Clupea harengus | Merlangius merlangus,0,3
+51.427464,3.717572,2026-01-18 00:00:00+00:00,2,2,Clupea harengus | Merlangius merlangus,0,2
+51.8743,3.6405,2026-01-23 07:42:00+00:00,2,2,Clupea harengus | Gadus morhua,1,1
+52.0,-128.0,2025-07-04 00:00:00+00:00,3,2,Sebastes melanops | Sebastes nebulosus,0,3
+52.064313,-128.34986,2025-07-08 00:00:00+00:00,29,2,Sebastes melanops | Sebastes nebulosus,28,1
+52.4362,3.2823,2026-01-22 15:35:00+00:00,5,2,Merlangius merlangus | Pleuronectes platessa,4,1
+52.7928,3.4705,2026-01-22 12:28:00+00:00,15,3,Gadus morhua | Merlangius merlangus | Pleuronectes platessa,0,15
+52.9205,4.2245,2026-01-19 15:00:00+00:00,4,2,Merlangius merlangus | Pleuronectes platessa,2,2
+53.1305,3.783,2026-01-22 09:43:00+00:00,8,3,Clupea harengus | Merlangius merlangus | Pleuronectes platessa,1,7
+53.1522,4.0508,2026-01-22 08:04:00+00:00,7,4,Clupea harengus | Gadus morhua | Merlangius merlangus | Pleuronectes platessa,1,6
+53.4404,1.0674,2026-01-23 07:34:00+00:00,8,4,Gadus morhua | Merlangius merlangus | Myoxocephalus scorpius | Pleuronectes platessa,3,5
+53.4659,0.669,2026-01-23 10:12:00+00:00,11,3,Gadus morhua | Myoxocephalus scorpius | Pleuronectes platessa,0,11
+53.944,7.3448,2026-01-21 12:08:00+00:00,8,2,Clupea harengus | Merlangius merlangus,0,8
+53.9493,4.9103,2026-01-27 12:19:00+00:00,11,4,Clupea harengus | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,2,9
+53.9678,5.3862,2026-01-27 15:03:00+00:00,13,3,Clupea harengus | Merlangius merlangus | Pleuronectes platessa,4,9
+54.0805,1.836,2026-01-21 09:53:00+00:00,5,3,Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,0,5
+54.0972,0.9704,2026-01-21 13:49:00+00:00,2,2,Melanogrammus aeglefinus | Myoxocephalus scorpius,0,2
+54.1444,2.2762,2026-01-21 07:12:00+00:00,4,3,Clupea harengus | Melanogrammus aeglefinus | Pleuronectes platessa,0,4
+54.2538,6.3377,2026-01-20 13:04:00+00:00,11,4,Clupea harengus | Gadus morhua | Merlangius merlangus | Pleuronectes platessa,1,10
+54.3135,7.019,2026-01-20 15:29:00+00:00,10,4,Clupea harengus | Hippoglossoides platessoides | Merlangius merlangus | Pleuronectes platessa,1,9
+54.3195,4.3957,2026-01-27 08:15:00+00:00,12,5,Clupea harengus | Gadus morhua | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,1,11
+54.3467,5.746,2026-01-20 10:17:00+00:00,17,5,Clupea harengus | Gadus morhua | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,6,11
+54.4184,3.084,2026-01-20 15:38:00+00:00,10,4,Clupea harengus | Gadus morhua | Merlangius merlangus | Pleuronectes platessa,3,7
+54.552,2.8165,2026-01-28 07:42:00+00:00,14,4,Clupea harengus | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,2,12
+54.6422,5.5237,2026-01-20 07:46:00+00:00,23,5,Clupea harengus | Gadus morhua | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,6,17
+54.682,1.3708,2026-01-28 12:21:00+00:00,7,3,Clupea harengus | Melanogrammus aeglefinus | Pleuronectes platessa,5,2
+54.6846,2.7001,2026-01-20 12:49:00+00:00,15,4,Clupea harengus | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,4,11
+54.7143,4.5618,2026-01-27 07:30:00+00:00,7,3,Clupea harengus | Melanogrammus aeglefinus | Merlangius merlangus,4,3
+54.7274,5.2031,2026-01-27 11:12:00+00:00,11,4,Clupea harengus | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,3,8
+54.7707,3.3349,2026-01-20 09:56:00+00:00,7,5,Clupea harengus | Gadus morhua | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,1,6
+54.8417,6.3749,2026-01-15 14:32:00+00:00,9,5,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Pleuronectes platessa,1,8
+55.0745,3.5792,2026-01-20 07:16:00+00:00,11,3,Clupea harengus | Gadus morhua | Pleuronectes platessa,0,11
+55.1437,1.326,2026-01-28 15:17:00+00:00,5,2,Hippoglossoides platessoides | Melanogrammus aeglefinus,4,1
+55.1676,6.512,2026-01-15 11:15:00+00:00,16,5,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus,8,8
+55.3774,4.3142,2026-01-18 15:26:00+00:00,15,6,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,4,11
+55.4468,5.3945,2026-01-18 07:22:00+00:00,18,6,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,4,14
+55.619,0.227,2026-01-29 08:06:00+00:00,11,5,Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,3,8
+55.6409,7.1746,2026-01-16 07:21:00+00:00,10,3,Merlangius merlangus | Myoxocephalus scorpius | Pleuronectes platessa,0,10
+55.6703,5.6357,2026-01-17 14:40:00+00:00,15,6,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,6,9
+55.7037,1.358,2026-01-29 14:55:00+00:00,14,5,Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,7,7
+55.7745,6.4276,2026-01-17 07:53:00+00:00,12,6,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,3,9
+55.7749,4.8743,2026-01-18 11:16:00+00:00,8,5,Clupea harengus | Gadus morhua | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,4,4
+55.7795,0.8413,2026-01-29 11:43:00+00:00,16,4,Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Pleuronectes platessa,7,9
+55.8028,3.2622,2026-01-19 15:15:00+00:00,18,5,Clupea harengus | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,8,10
+55.8977,-0.3678,2026-01-30 08:03:00+00:00,22,6,Argentina sphyraena | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,7,15
+56.0201,4.1849,2026-01-19 08:09:00+00:00,10,5,Clupea harengus | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,2,8
+56.1328,7.3272,2026-01-28 07:23:00+00:00,4,3,Gadus morhua | Merlangius merlangus | Pleuronectes platessa,0,4
+56.1526,3.3505,2026-01-19 11:34:00+00:00,14,4,Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,5,9
+56.1548,6.1127,2026-01-29 07:47:00+00:00,20,5,Clupea harengus | Gadus morhua | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,5,15
+56.2237,10.9637,2026-01-21 07:21:00+00:00,28,6,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Merlangius merlangus | Myoxocephalus scorpius | Pleuronectes platessa,7,21
+56.326,-8.457,2026-02-25 12:30:00+00:00,5,2,Argentina sphyraena | Lepidorhombus whiffiagonis,4,1
+56.3512,11.9185,2026-01-21 13:55:00+00:00,16,6,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,2,14
+56.3563,12.5509,2026-01-22 09:09:00+00:00,13,5,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Merlangius merlangus | Pleuronectes platessa,0,13
+56.3992,12.2544,2026-01-22 07:12:00+00:00,32,6,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,0,32
+56.4467,11.0845,2026-01-21 09:27:00+00:00,23,5,Clupea harengus | Gadus morhua | Merlangius merlangus | Myoxocephalus scorpius | Pleuronectes platessa,8,15
+56.5476,12.558,2026-01-22 11:24:00+00:00,12,4,Clupea harengus | Hippoglossoides platessoides | Merlangius merlangus | Pleuronectes platessa,0,12
+56.5713,7.181,2026-01-28 13:04:00+00:00,7,4,Clupea harengus | Gadus morhua | Merlangius merlangus | Myoxocephalus scorpius,0,7
+56.5731,5.9664,2026-01-29 11:40:00+00:00,15,6,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,4,11
+56.5945,6.8914,2026-01-28 15:04:00+00:00,20,6,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,3,17
+56.6232,11.8257,2026-01-23 07:22:00+00:00,23,6,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,5,18
+56.793,5.7959,2026-01-26 07:42:00+00:00,19,5,Clupea harengus | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,5,14
+56.8002,11.8301,2026-01-23 09:40:00+00:00,13,4,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Pleuronectes platessa,2,11
+56.802,-8.565,2026-02-24 14:10:00+00:00,3,2,Argentina sphyraena | Lepidorhombus whiffiagonis,1,2
+56.8172,12.2116,2026-01-22 14:38:00+00:00,16,5,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Merlangius merlangus | Pleuronectes platessa,3,13
+56.8739,12.2928,2026-01-23 12:39:00+00:00,16,6,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Merlangius merlangus | Myoxocephalus scorpius | Pleuronectes platessa,2,14
+56.919,7.2899,2026-01-25 10:52:00+00:00,18,6,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,2,16
+56.9513,11.665,2026-01-20 14:36:00+00:00,18,7,Argentina sphyraena | Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,6,12
+56.9934,6.5695,2026-01-26 13:54:00+00:00,24,7,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa | Pollachius virens,2,22
+57.0124,12.2118,2026-01-23 14:33:00+00:00,22,7,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Myoxocephalus scorpius | Pleuronectes platessa,2,20
+57.081,-8.479,2026-02-24 10:22:00+00:00,10,2,Argentina sphyraena | Lepidorhombus whiffiagonis,9,1
+57.09094,-135.50109,2026-07-21 15:16:00+00:00,2,2,Anarrhichthys ocellatus | Sebastes nebulosus,1,1
+57.0986,6.8209,2026-01-25 13:43:00+00:00,27,6,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,3,24
+57.1387,11.8547,2026-01-29 08:57:00+00:00,11,5,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Merlangius merlangus | Pleuronectes platessa,1,10
+57.1388,7.7897,2026-01-14 12:27:00+00:00,13,6,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,2,11
+57.1804,11.4456,2026-01-20 11:46:00+00:00,11,5,Clupea harengus | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,3,8
+57.1856,11.6594,2026-01-29 12:07:00+00:00,26,6,Argentina sphyraena | Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Pleuronectes platessa,7,19
+57.2137,12.0497,2026-01-29 07:12:00+00:00,13,6,Clupea harengus | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Myoxocephalus scorpius | Pleuronectes platessa,4,9
+57.2379,7.299,2026-01-25 08:00:00+00:00,21,5,Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,4,17
+57.2578,-0.7972,2026-02-15 09:08:00+00:00,2,2,Argentina sphyraena | Pollachius virens,1,1
+57.316,0.569,2026-02-11 11:03:00+00:00,2,2,Argentina sphyraena | Pollachius virens,0,2
+57.3381,11.5832,2026-01-20 09:38:00+00:00,17,7,Argentina sphyraena | Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,2,15
+57.403,11.3224,2026-01-20 07:25:00+00:00,18,7,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Myoxocephalus scorpius | Pleuronectes platessa,3,15
+57.4548,8.5777,2026-01-27 12:25:00+00:00,22,5,Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,3,19
+57.4685,10.875,2026-01-19 13:06:00+00:00,16,5,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Merlangius merlangus | Pleuronectes platessa,6,10
+57.4764,8.4708,2026-01-13 14:57:00+00:00,12,5,Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pollachius virens,5,7
+57.4867,9.072,2026-01-27 15:33:00+00:00,7,5,Clupea harengus | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,1,6
+57.4874,9.1275,2026-01-13 10:31:00+00:00,16,5,Clupea harengus | Hippoglossoides platessoides | Merlangius merlangus | Myoxocephalus scorpius | Pleuronectes platessa,2,14
+57.495,-8.575,2026-02-23 12:20:00+00:00,10,2,Argentina sphyraena | Lepidorhombus whiffiagonis,8,2
+57.526,1.101,2026-01-26 08:09:00+00:00,21,7,Argentina sphyraena | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa | Pollachius virens,6,15
+57.568,-9.062,2026-02-23 07:44:00+00:00,9,2,Argentina sphyraena | Lepidorhombus whiffiagonis,8,1
+57.6332,8.8144,2026-01-27 09:56:00+00:00,30,6,Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa | Pollachius virens,10,20
+57.6691,11.3637,2026-01-24 07:18:00+00:00,15,6,Argentina sphyraena | Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Pleuronectes platessa,6,9
+57.6756,10.9559,2026-01-19 10:28:00+00:00,19,5,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Merlangius merlangus | Pleuronectes platessa,5,14
+57.7071,9.5867,2026-01-13 07:19:00+00:00,22,7,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa | Pollachius virens,8,14
+57.7603,9.7996,2026-01-28 14:38:00+00:00,33,8,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Myoxocephalus scorpius | Pleuronectes platessa | Pollachius virens,8,25
+57.7725,8.7617,2026-01-27 07:56:00+00:00,10,3,Hippoglossoides platessoides | Melanogrammus aeglefinus | Pollachius virens,0,10
+57.781,-3.531,2026-01-27 13:28:00+00:00,20,7,Argentina sphyraena | Clupea harengus | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Myoxocephalus scorpius | Pleuronectes platessa,4,16
+57.8227,11.0464,2026-01-24 09:28:00+00:00,20,5,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Merlangius merlangus | Pleuronectes platessa,5,15
+57.8547,10.9458,2026-01-24 10:57:00+00:00,21,7,Argentina sphyraena | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa | Pollachius virens,4,17
+57.874,-2.784,2026-01-27 08:19:00+00:00,33,6,Argentina sphyraena | Clupea harengus | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,11,22
+57.885,-9.195,2026-02-22 09:52:00+00:00,9,2,Argentina sphyraena | Lepidorhombus whiffiagonis,6,3
+57.8889,11.1857,2026-01-19 07:49:00+00:00,29,6,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,6,23
+57.928,0.676,2026-01-26 11:48:00+00:00,26,7,Argentina sphyraena | Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pollachius virens,2,24
+57.9632,9.8134,2026-01-28 11:14:00+00:00,22,7,Argentina sphyraena | Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pollachius virens,6,16
+57.967,-8.249,2026-02-23 17:48:00+00:00,3,2,Argentina sphyraena | Lepidorhombus whiffiagonis,2,1
+57.971,-9.421,2026-02-22 07:52:00+00:00,15,2,Argentina sphyraena | Lepidorhombus whiffiagonis,13,2
+58.0038,9.8035,2026-01-28 09:25:00+00:00,32,7,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa | Pollachius virens,7,25
+58.0641,11.0758,2026-01-24 13:38:00+00:00,22,6,Argentina sphyraena | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pollachius virens,5,17
+58.0761,9.8246,2026-01-28 07:33:00+00:00,7,4,Clupea harengus | Hippoglossoides platessoides | Melanogrammus aeglefinus | Pollachius virens,0,7
+58.0779,10.7339,2026-01-30 07:11:00+00:00,15,6,Argentina sphyraena | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pollachius virens,2,13
+58.201,-3.172,2026-01-28 08:20:00+00:00,25,5,Argentina sphyraena | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,4,21
+58.209,0.418,2026-01-26 15:16:00+00:00,37,6,Argentina sphyraena | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pollachius virens,3,34
+58.2193,4.3403,2026-02-14 13:56:00+00:00,6,2,Argentina sphyraena | Pollachius virens,5,1
+58.234,-8.947,2026-02-22 13:31:00+00:00,8,2,Argentina sphyraena | Lepidorhombus whiffiagonis,6,2
+58.2555,11.1601,2026-01-30 14:20:00+00:00,19,5,Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Merlangius merlangus | Pleuronectes platessa,4,15
+58.2605,3.3695,2026-02-14 07:23:00+00:00,5,2,Argentina sphyraena | Pollachius virens,4,1
+58.301,10.9769,2026-01-30 12:28:00+00:00,20,7,Argentina sphyraena | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa | Pollachius virens,3,17
+58.313,-8.767,2026-02-22 16:04:00+00:00,7,2,Argentina sphyraena | Lepidorhombus whiffiagonis,5,2
+58.3267,10.8485,2026-01-30 09:56:00+00:00,25,6,Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa | Pollachius virens,2,23
+58.361,-2.833,2026-01-28 11:03:00+00:00,25,4,Argentina sphyraena | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,9,16
+58.4355,3.2643,2026-02-24 07:21:00+00:00,6,2,Argentina sphyraena | Pollachius virens,5,1
+58.4635,11.1376,2026-01-31 07:15:00+00:00,11,5,Argentina sphyraena | Clupea harengus | Hippoglossoides platessoides | Merlangius merlangus | Pleuronectes platessa,4,7
+58.5072,10.8376,2026-01-31 09:36:00+00:00,18,4,Argentina sphyraena | Gadus morhua | Hippoglossoides platessoides | Merlangius merlangus,6,12
+58.5622,10.8893,2026-01-31 12:10:00+00:00,12,6,Argentina sphyraena | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,4,8
+58.626,0.7257,2026-02-23 09:32:00+00:00,7,3,Argentina sphyraena | Lepidorhombus whiffiagonis | Pollachius virens,2,5
+58.6345,10.8404,2026-01-31 13:35:00+00:00,14,4,Argentina sphyraena | Gadus morhua | Hippoglossoides platessoides | Pleuronectes platessa,1,13
+58.74,-6.362,2026-02-21 13:50:00+00:00,4,2,Argentina sphyraena | Lepidorhombus whiffiagonis,3,1
+58.797,-2.379,2026-01-28 15:11:00+00:00,30,5,Argentina sphyraena | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,12,18
+58.806,-6.695,2026-02-21 16:12:00+00:00,8,3,Argentina sphyraena | Lepidorhombus whiffiagonis | Pollachius virens,5,3
+58.87,-3.813,2026-01-29 08:31:00+00:00,14,7,Argentina sphyraena | Clupea harengus | Gadus morhua | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa | Pollachius virens,1,13
+58.87,0.276,2026-02-12 07:44:00+00:00,3,2,Argentina sphyraena | Pollachius virens,2,1
+58.921,3.199,2026-02-13 10:29:00+00:00,3,2,Argentina sphyraena | Pollachius virens,2,1
+58.9347,-1.883,2026-02-20 10:34:00+00:00,2,2,Argentina sphyraena | Lepidorhombus whiffiagonis,1,1
+59.0827,-0.8793,2026-02-21 07:18:00+00:00,2,2,Lepidorhombus whiffiagonis | Pollachius virens,1,1
+59.084,-0.154,2026-02-12 10:16:00+00:00,3,2,Argentina sphyraena | Pollachius virens,1,2
+59.1348,3.1252,2026-02-13 07:53:00+00:00,14,3,Argentina sphyraena | Lepidorhombus whiffiagonis | Pollachius virens,5,9
+59.141,-4.111,2026-02-17 09:35:00+00:00,3,2,Argentina sphyraena | Pollachius virens,0,3
+59.152,-6.342,2026-02-19 15:06:00+00:00,3,2,Lepidorhombus whiffiagonis | Pollachius virens,2,1
+59.2248,1.5815,2026-02-19 07:15:00+00:00,8,2,Lepidorhombus whiffiagonis | Pollachius virens,7,1
+59.230388,9.141723,2026-02-06 00:00:00+00:00,2,2,Salmo trutta | Salvelinus alpinus,1,1
+59.242,0.8125,2026-02-19 11:20:00+00:00,9,3,Argentina sphyraena | Lepidorhombus whiffiagonis | Pollachius virens,5,4
+59.2683,0.7383,2026-02-22 11:18:00+00:00,9,3,Argentina sphyraena | Lepidorhombus whiffiagonis | Pollachius virens,5,4
+59.269,-4.871,2026-02-19 07:40:00+00:00,8,2,Lepidorhombus whiffiagonis | Pollachius virens,7,1
+59.274,2.5288,2026-02-12 16:14:00+00:00,13,3,Argentina sphyraena | Lepidorhombus whiffiagonis | Pollachius virens,3,10
+59.375,-3.776,2026-01-29 12:42:00+00:00,24,8,Argentina sphyraena | Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Lepidorhombus whiffiagonis | Melanogrammus aeglefinus | Merlangius merlangus | Pollachius virens,8,16
+59.524,-5.386,2026-02-19 10:36:00+00:00,2,2,Lepidorhombus whiffiagonis | Pollachius virens,1,1
+59.5355,-1.2455,2026-02-21 13:40:00+00:00,2,2,Lepidorhombus whiffiagonis | Pollachius virens,1,1
+59.547,-4.622,2026-02-17 15:37:00+00:00,7,2,Lepidorhombus whiffiagonis | Pollachius virens,1,6
+59.58,-3.817,2026-01-29 15:13:00+00:00,17,6,Argentina sphyraena | Gadus morhua | Hippoglossoides platessoides | Lepidorhombus whiffiagonis | Merlangius merlangus | Pleuronectes platessa,8,9
+59.6748,-0.8775,2026-02-21 16:33:00+00:00,3,2,Lepidorhombus whiffiagonis | Pollachius virens,1,2
+59.6937,3.1713,2026-02-11 10:28:00+00:00,16,3,Argentina sphyraena | Lepidorhombus whiffiagonis | Pollachius virens,10,6
+59.7127,2.7598,2026-02-12 10:30:00+00:00,9,3,Argentina sphyraena | Lepidorhombus whiffiagonis | Pollachius virens,5,4
+59.7232,0.677,2026-02-19 16:10:00+00:00,10,3,Argentina sphyraena | Lepidorhombus whiffiagonis | Pollachius virens,6,4
+59.787,-0.517,2026-02-03 14:47:00+00:00,4,2,Argentina sphyraena | Lepidorhombus whiffiagonis,3,1
+59.955,-4.979,2026-02-18 10:58:00+00:00,4,2,Argentina sphyraena | Lepidorhombus whiffiagonis,3,1
+60.041,-4.149,2026-02-18 07:44:00+00:00,10,3,Argentina sphyraena | Lepidorhombus whiffiagonis | Pollachius virens,3,7
+60.05,1.1115,2026-02-21 10:59:00+00:00,3,3,Argentina sphyraena | Lepidorhombus whiffiagonis | Pollachius virens,1,2
+60.054,-1.502,2026-01-31 11:55:00+00:00,21,7,Argentina sphyraena | Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa,5,16
+60.1138,3.1588,2026-02-11 14:28:00+00:00,7,2,Lepidorhombus whiffiagonis | Pollachius virens,3,4
+60.116,-0.318,2026-02-03 11:09:00+00:00,6,3,Argentina sphyraena | Lepidorhombus whiffiagonis | Pollachius virens,1,5
+60.2062,0.567,2026-02-21 14:00:00+00:00,8,3,Argentina sphyraena | Lepidorhombus whiffiagonis | Pollachius virens,3,5
+60.242,-2.243,2026-01-30 08:45:00+00:00,33,5,Argentina sphyraena | Gadus morhua | Lepidorhombus whiffiagonis | Melanogrammus aeglefinus | Merlangius merlangus,13,20
+60.2853,-0.257,2026-02-22 07:21:00+00:00,23,2,Argentina sphyraena | Lepidorhombus whiffiagonis,8,15
+60.315,0.27,2026-02-03 08:13:00+00:00,14,3,Argentina sphyraena | Lepidorhombus whiffiagonis | Pollachius virens,6,8
+60.382,-1.56,2026-01-31 08:27:00+00:00,34,9,Argentina sphyraena | Clupea harengus | Gadus morhua | Hippoglossoides platessoides | Lepidorhombus whiffiagonis | Melanogrammus aeglefinus | Merlangius merlangus | Pleuronectes platessa | Pollachius virens,4,30
+60.5402,1.2212,2026-02-22 14:18:00+00:00,19,3,Argentina sphyraena | Lepidorhombus whiffiagonis | Pollachius virens,3,16
+60.552,-2.274,2026-01-30 11:52:00+00:00,49,7,Argentina sphyraena | Gadus morhua | Hippoglossoides platessoides | Lepidorhombus whiffiagonis | Melanogrammus aeglefinus | Merlangius merlangus | Pollachius virens,15,34
+60.6126,3.0586,2026-02-26 07:54:00+00:00,8,2,Lepidorhombus whiffiagonis | Pollachius virens,7,1
+60.735,-1.215,2026-02-02 08:15:00+00:00,4,2,Argentina sphyraena | Pollachius virens,1,3
+60.738,-0.428,2026-02-04 13:36:00+00:00,17,3,Argentina sphyraena | Lepidorhombus whiffiagonis | Pollachius virens,6,11
+60.7555,2.7537,2026-02-26 10:17:00+00:00,8,2,Lepidorhombus whiffiagonis | Pollachius virens,5,3
+60.773,-0.683,2026-02-04 15:26:00+00:00,4,3,Argentina sphyraena | Lepidorhombus whiffiagonis | Pollachius virens,1,3
+60.913,-1.88,2026-01-30 15:16:00+00:00,23,6,Argentina sphyraena | Clupea harengus | Gadus morhua | Lepidorhombus whiffiagonis | Melanogrammus aeglefinus | Pollachius virens,1,22
+60.956,0.12,2026-02-04 10:37:00+00:00,8,2,Argentina sphyraena | Lepidorhombus whiffiagonis,3,5
+60.9587,2.123,2026-02-23 15:55:00+00:00,11,3,Argentina sphyraena | Lepidorhombus whiffiagonis | Pollachius virens,9,2
+61.0263,2.526,2026-02-26 13:05:00+00:00,11,3,Argentina sphyraena | Lepidorhombus whiffiagonis | Pollachius virens,6,5
+61.03,-1.191,2026-02-02 11:05:00+00:00,9,3,Argentina sphyraena | Lepidorhombus whiffiagonis | Pollachius virens,4,5
+61.137,0.149,2026-02-04 08:17:00+00:00,10,2,Argentina sphyraena | Lepidorhombus whiffiagonis,8,2
+61.148,0.6453,2026-02-23 07:20:00+00:00,19,3,Argentina sphyraena | Lepidorhombus whiffiagonis | Pollachius virens,11,8
+61.1927,1.2453,2026-02-23 10:03:00+00:00,10,3,Argentina sphyraena | Lepidorhombus whiffiagonis | Pollachius virens,7,3
+62.122281,11.95478,2026-02-13 00:00:00+00:00,2,2,Salmo trutta | Salvelinus alpinus,1,1
+63.339357,10.644919,2026-01-24 00:00:00+00:00,2,2,Salmo trutta | Salvelinus alpinus,0,2
+64.110198,11.326291,2026-01-30 00:00:00+00:00,2,2,Gadus morhua | Merlangius merlangus,0,2

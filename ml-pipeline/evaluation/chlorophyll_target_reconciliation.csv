@@ -1,0 +1,6 @@
+metric,value
+original_records,19147
+eligible_records,19147
+exact_unique_targets,13073
+exact_duplicate_records,6074
+unique_observation_ids,19147

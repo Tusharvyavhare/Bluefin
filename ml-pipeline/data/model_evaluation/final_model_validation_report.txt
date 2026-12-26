@@ -1,0 +1,234 @@
+===========================================================================
+BLUEFIN
+FINAL MACHINE LEARNING MODEL VALIDATION REPORT
+===========================================================================
+
+Report generated: 2026-12-24 14:40:12
+
+1. PROJECT OVERVIEW
+---------------------------------------------------------------------------
+
+Bluefin is a fish mapping and environmental analysis platform.
+
+This evaluation examines whether environmental measurements can
+differentiate selected fish species using machine learning.
+
+The model uses:
+
+- Sea Surface Temperature (SST)
+- Chlorophyll-a concentration
+
+The target variable is scientific_name.
+
+The evaluated species are:
+
+1. Thunnus albacares
+2. Katsuwonus pelamis
+3. Sardinella longiceps
+
+
+2. DATASET INFORMATION
+---------------------------------------------------------------------------
+
+Total observations used: 171
+
+Species distribution:
+
+Thunnus albacares       : 83
+Katsuwonus pelamis      : 77
+Sardinella longiceps    : 11
+
+Dataset characteristics:
+
+- Environmental measurements are available for all 171 observations.
+- The dataset contains presence-only observations.
+- Species representation is imbalanced.
+- The Sardinella longiceps class has a particularly small sample size.
+
+
+3. RANDOM CROSS-VALIDATION
+---------------------------------------------------------------------------
+
+Method: Stratified 5-Fold Cross Validation
+
+The models were evaluated using:
+
+- Random Forest
+- Support Vector Machine
+- Logistic Regression
+
+Random Forest achieved the highest mean macro F1 score.
+
+Accuracy:          0.6555
+Balanced Accuracy: 0.7065
+Macro F1:          0.6537
+
+Model comparison results:
+              model  accuracy_mean  accuracy_std  balanced_accuracy_mean  balanced_accuracy_std  macro_f1_mean  macro_f1_std
+      Random Forest       0.655462      0.098610                0.706454               0.118093       0.653709      0.095647
+                SVM       0.572773      0.062390                0.666193               0.068980       0.614565      0.045467
+Logistic Regression       0.491261      0.050592                0.598595               0.082753       0.468079      0.021101
+
+4. SPATIAL VALIDATION
+---------------------------------------------------------------------------
+
+Method: Stratified Group 5-Fold Cross Validation
+
+Geographic groups were created using latitude and longitude.
+
+This validation tests whether the model can generalize to geographically
+separated observations rather than relying on randomly distributed samples.
+
+Number of geographic groups: 62
+Number of observations: 171
+
+Mean Accuracy:          0.4489
+Mean Balanced Accuracy: 0.4494
+Mean Macro F1:          0.3791
+
+Spatial and temporal fold results:
+      validation  accuracy  balanced_accuracy  macro_f1
+  Spatial Fold 1  0.500000           0.433333  0.284600
+  Spatial Fold 2  0.538462           0.673645  0.539199
+  Spatial Fold 3  0.388889           0.344444  0.325439
+  Spatial Fold 4  0.517241           0.523810  0.545285
+  Spatial Fold 5  0.300000           0.271605  0.201058
+Temporal Holdout  0.514286           0.641414  0.641550
+
+5. TEMPORAL VALIDATION
+---------------------------------------------------------------------------
+
+Method: Chronological 80/20 Holdout
+
+Training observations: 136
+Testing observations: 35
+
+Training period:
+1999-11-05 to 2026-08-01
+
+Testing period:
+2026-08-04 to 2026-10-09
+
+Accuracy:          0.5143
+Balanced Accuracy: 0.6414
+Macro F1:          0.6415
+
+Important limitation:
+
+Only one Sardinella longiceps observation was present in the temporal
+testing dataset. Therefore, its individual classification performance
+cannot be considered reliable.
+
+
+6. COMPARATIVE VALIDATION RESULTS
+---------------------------------------------------------------------------
+                    validation  accuracy  balanced_accuracy  macro_f1
+Random 5-Fold Cross Validation  0.655462           0.706454  0.653709
+            Spatial Validation  0.448918           0.449367  0.379116
+              Temporal Holdout  0.514286           0.641414  0.641550
+
+Interpretation:
+
+Random cross-validation produced a macro F1 score of approximately 65.37%.
+
+Spatial validation produced a substantially lower macro F1 score of
+approximately 35.89%.
+
+Temporal validation produced a macro F1 score of approximately 64.16%.
+
+The difference between random and spatial validation indicates that
+the model has difficulty generalizing to geographically separated
+observations.
+
+Random cross-validation alone would therefore provide an overly
+optimistic estimate of geographic generalization.
+
+
+7. CLASSIFICATION REPORT
+---------------------------------------------------------------------------
+BLUEFIN SPECIES CLASSIFICATION REPORT
+
+Selected baseline: Random Forest
+
+                      precision    recall  f1-score   support
+
+  Katsuwonus pelamis       0.63      0.58      0.61        77
+Sardinella longiceps       0.56      0.82      0.67        11
+   Thunnus albacares       0.69      0.70      0.69        83
+
+            accuracy                           0.65       171
+           macro avg       0.63      0.70      0.66       171
+        weighted avg       0.66      0.65      0.65       171
+
+
+8. RESEARCH LIMITATIONS
+---------------------------------------------------------------------------
+
+1. The environmental dataset contains only 171 observations.
+
+2. The three species have unequal sample sizes.
+
+3. Sardinella longiceps has only 11 observations.
+
+4. The source observations are presence-only records.
+
+5. Verified species absence observations are unavailable.
+
+6. Environmental measurements are available for only a small
+   fraction of the complete fish observation dataset.
+
+7. Spatial validation demonstrates weak geographic generalization.
+
+8. Temporal validation has a small testing dataset.
+
+9. The model performs classification among the three observed species.
+   It does not establish global species distribution or habitat suitability.
+
+10. The evaluation results do not establish ecological causation.
+
+
+9. RECOMMENDATIONS FOR FUTURE IMPROVEMENT
+---------------------------------------------------------------------------
+
+1. Increase environmental observation coverage.
+
+2. Collect more observations for underrepresented species.
+
+3. Improve geographic coverage across ocean regions.
+
+4. Investigate spatially separated training and testing datasets.
+
+5. Evaluate additional environmental variables such as depth,
+   salinity, dissolved oxygen and ocean currents.
+
+6. Investigate class imbalance using appropriate training techniques.
+
+7. Evaluate model calibration and prediction uncertainty.
+
+8. Obtain verified absence data before attempting habitat suitability
+   or species presence-absence modelling.
+
+9. Repeat spatial and temporal validation after collecting more data.
+
+
+10. FINAL CONCLUSION
+---------------------------------------------------------------------------
+
+The Bluefin machine learning evaluation demonstrates that environmental
+features such as sea surface temperature and chlorophyll-a contain
+information that can help differentiate the selected fish species.
+
+However, the difference between random and spatial validation results
+indicates that geographic generalization remains a major challenge.
+
+The current Random Forest model should be treated as an experimental
+species classification baseline rather than a production-ready
+global fish distribution prediction model.
+
+Further data collection, geographic validation and model improvement
+are required before making reliable habitat suitability predictions.
+
+
+===========================================================================
+END OF REPORT
+===========================================================================

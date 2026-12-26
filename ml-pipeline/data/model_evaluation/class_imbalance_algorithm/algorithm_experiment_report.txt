@@ -1,0 +1,62 @@
+BLUEFIN CLASS IMBALANCE AND ALGORITHM EXPERIMENT
+=================================================================
+
+Valid observations: 171
+Species count: 3
+Geographic groups: 62
+Spatial folds: 5
+
+Species distribution:
+scientific_name
+Thunnus albacares       83
+Katsuwonus pelamis      77
+Sardinella longiceps    11
+
+Fold-level comparison:
+              model  accuracy_mean  accuracy_std  balanced_accuracy_mean  balanced_accuracy_std  macro_f1_mean  macro_f1_std
+      Random Forest       0.454264      0.176043                0.436487               0.167059       0.347838      0.172432
+        Extra Trees       0.395562      0.108613                0.429817               0.178610       0.324373      0.161592
+                SVM       0.335029      0.161438                0.377145               0.204572       0.305039      0.192401
+Logistic Regression       0.412920      0.175333                0.431432               0.212719       0.297668      0.153411
+   Dummy Classifier       0.413213      0.083388                0.400000               0.091287       0.193700      0.026023
+
+Pooled out-of-fold comparison:
+              model  pooled_accuracy  pooled_balanced_accuracy  pooled_macro_f1
+      Random Forest         0.467836                  0.511866         0.453518
+        Extra Trees         0.403509                  0.545924         0.444254
+                SVM         0.333333                  0.421687         0.403332
+Logistic Regression         0.415205                  0.549575         0.407661
+   Dummy Classifier         0.403509                  0.284932         0.272603
+
+Species-wise performance:
+              model              species  precision   recall  f1_score  support
+      Random Forest   Katsuwonus pelamis   0.403846 0.272727  0.325581       77
+      Random Forest Sardinella longiceps   0.368421 0.636364  0.466667       11
+      Random Forest    Thunnus albacares   0.520000 0.626506  0.568306       83
+        Extra Trees   Katsuwonus pelamis   0.322034 0.246753  0.279412       77
+        Extra Trees Sardinella longiceps   0.434783 0.909091  0.588235       11
+        Extra Trees    Thunnus albacares   0.449438 0.481928  0.465116       83
+                SVM   Katsuwonus pelamis   0.304348 0.363636  0.331361       77
+                SVM Sardinella longiceps   0.538462 0.636364  0.583333       11
+                SVM    Thunnus albacares   0.333333 0.265060  0.295302       83
+Logistic Regression   Katsuwonus pelamis   0.172414 0.064935  0.094340       77
+Logistic Regression Sardinella longiceps   0.416667 0.909091  0.571429       11
+Logistic Regression    Thunnus albacares   0.474576 0.674699  0.557214       83
+   Dummy Classifier   Katsuwonus pelamis   0.373134 0.324675  0.347222       77
+   Dummy Classifier Sardinella longiceps   0.000000 0.000000  0.000000       11
+   Dummy Classifier    Thunnus albacares   0.423077 0.530120  0.470588       83
+
+Best model by mean fold Macro F1:
+Random Forest
+Mean Macro F1: 0.3478
+Mean Accuracy: 0.4543
+Mean Balanced Accuracy: 0.4365
+
+IMPORTANT LIMITATIONS:
+- The dataset contains only 171 complete environmental observations.
+- Sardinella longiceps has only 11 observations.
+- Sardine observations occur in only five geographic groups.
+- Some spatial test folds contain no Sardine observations.
+- The dataset contains presence-only observations.
+- Results do not establish global habitat suitability.
+- Pooled metrics and mean fold metrics answer different questions.

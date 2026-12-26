@@ -1,0 +1,21 @@
+actual_species,predicted_species,error_count
+Sebastes helvomaculatus,Citharichthys sordidus,247
+Urophycis chuss,Myoxocephalus octodecemspinosus,211
+Sebastes melanops,Sebastes nebulosus,139
+Sebastes atrovirens,Cebidichthys violaceus,111
+Hypsypops rubicundus,Sebastes miniatus,96
+Nemipterus furcosus,Lethrinus lentjan,88
+Clupea harengus,Salmo trutta,84
+Gadus morhua,Hippoglossoides platessoides,83
+Phaeoptyx conklini,Scarus iseri,82
+Anarrhichthys ocellatus,Sebastes nebulosus,81
+Serranus scriba,Diplodus sargus,79
+Serranus scriba,Chromis chromis,79
+Coris julis,Chromis chromis,79
+Citharichthys sordidus,Sebastes nebulosus,78
+Cynoscion arenarius,Ariopsis felis,77
+Hippoglossoides platessoides,Melanogrammus aeglefinus,76
+Chromis chromis,Serranus scriba,73
+Plectropomus leopardus,Chlorurus microrhinos,72
+Abudefduf bengalensis,Plectropomus leopardus,72
+Melichthys niger,Scarus iseri,70

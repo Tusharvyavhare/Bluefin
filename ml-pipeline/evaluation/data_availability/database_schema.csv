@@ -1,0 +1,88 @@
+table,column,data_type
+fish_observations,id,UUID
+fish_observations,species_id,UUID
+fish_observations,source_id,UUID
+fish_observations,external_record_id,VARCHAR(255)
+fish_observations,latitude,DOUBLE PRECISION
+fish_observations,longitude,DOUBLE PRECISION
+fish_observations,observation_date,TIMESTAMP
+fish_observations,depth_m,"NUMERIC(10, 2)"
+fish_observations,occurrence_status,VARCHAR(30)
+fish_observations,data_quality,TEXT
+fish_observations,created_at,TIMESTAMP
+data_sources,id,UUID
+data_sources,source_name,VARCHAR(150)
+data_sources,source_url,TEXT
+data_sources,license,TEXT
+data_sources,citation,TEXT
+data_sources,created_at,TIMESTAMP
+fish_species,id,UUID
+fish_species,scientific_name,VARCHAR(200)
+fish_species,common_name,VARCHAR(200)
+fish_species,family,VARCHAR(150)
+fish_species,genus,VARCHAR(150)
+fish_species,habitat,TEXT
+fish_species,description,TEXT
+fish_species,image_url,TEXT
+fish_species,conservation_status,VARCHAR(100)
+fish_species,created_at,TIMESTAMP
+fish_species,aphia_id,BIGINT
+fish_species,taxon_rank,VARCHAR(50)
+fish_species,is_marine,BOOLEAN
+fish_species,is_brackish,BOOLEAN
+fish_species,is_freshwater,BOOLEAN
+environmental_observations,id,UUID
+environmental_observations,source_id,UUID
+environmental_observations,latitude,DOUBLE PRECISION
+environmental_observations,longitude,DOUBLE PRECISION
+environmental_observations,observed_at,TIMESTAMP
+environmental_observations,sea_temperature,"NUMERIC(7, 3)"
+environmental_observations,salinity,"NUMERIC(7, 3)"
+environmental_observations,depth_m,"NUMERIC(10, 2)"
+environmental_observations,dissolved_oxygen,"NUMERIC(8, 3)"
+environmental_observations,chlorophyll,"NUMERIC(10, 4)"
+environmental_observations,created_at,TIMESTAMP
+users,id,UUID
+users,full_name,VARCHAR(150)
+users,email,VARCHAR(255)
+users,password_hash,TEXT
+users,role,VARCHAR(30)
+users,is_active,BOOLEAN
+users,created_at,TIMESTAMP
+prediction_runs,id,UUID
+prediction_runs,user_id,UUID
+prediction_runs,model_version_id,UUID
+prediction_runs,latitude,DOUBLE PRECISION
+prediction_runs,longitude,DOUBLE PRECISION
+prediction_runs,requested_month,SMALLINT
+prediction_runs,input_features,JSONB
+prediction_runs,status,VARCHAR(30)
+prediction_runs,predicted_at,TIMESTAMP
+model_versions,id,UUID
+model_versions,model_name,VARCHAR(150)
+model_versions,version,VARCHAR(50)
+model_versions,algorithm,VARCHAR(100)
+model_versions,artifact_uri,TEXT
+model_versions,training_dataset,TEXT
+model_versions,evaluation_metrics,JSONB
+model_versions,is_active,BOOLEAN
+model_versions,created_at,TIMESTAMP
+prediction_results,id,UUID
+prediction_results,prediction_id,UUID
+prediction_results,species_id,UUID
+prediction_results,probability,"NUMERIC(7, 6)"
+prediction_results,suitability_class,VARCHAR(30)
+prediction_results,rank,INTEGER
+environmental_measurements,id,BIGINT
+environmental_measurements,fish_observation_id,UUID
+environmental_measurements,parameter,VARCHAR(50)
+environmental_measurements,value,DOUBLE PRECISION
+environmental_measurements,unit,VARCHAR(30)
+environmental_measurements,measurement_date,DATE
+environmental_measurements,latitude,DOUBLE PRECISION
+environmental_measurements,longitude,DOUBLE PRECISION
+environmental_measurements,source,VARCHAR(150)
+environmental_measurements,dataset,VARCHAR(150)
+environmental_measurements,grid_resolution,DOUBLE PRECISION
+environmental_measurements,quality_flag,VARCHAR(30)
+environmental_measurements,fetched_at,TIMESTAMP

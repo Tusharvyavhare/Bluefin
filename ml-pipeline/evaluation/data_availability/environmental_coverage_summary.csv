@@ -1,0 +1,8 @@
+feature,available_observations,missing_observations,availability_percentage
+has_sst,222,19732,1.11
+has_chlorophyll,177,19777,0.89
+has_both_environmental,171,19783,0.86
+has_any_environmental,228,19726,1.14
+missing_both_environmental,19726,228,98.86
+has_depth,5933,14021,29.73
+has_observation_date,19318,636,96.81

@@ -1,0 +1,5 @@
+distance_threshold_km,total_nearby_pairs,same_fold_pairs,cross_fold_pairs,cross_fold_percentage,unique_observations_involved
+1,122261,120691,1570,1.28,13709
+5,174724,166120,8604,4.92,15848
+10,234592,211883,22709,9.68,16833
+25,338038,275413,62625,18.53,18037

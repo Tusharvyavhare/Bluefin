@@ -1,0 +1,7 @@
+group,species_a,species_b,records_a,records_b,median_nearest_distance_km,mean_nearest_distance_km,within_1km,within_5km,within_10km,within_25km
+NORTHEAST_PACIFIC,Sebastes miniatus,Cebidichthys violaceus,300,300,3.6826723239700963,8.396191528771038,45,171,234,289
+NORTHEAST_PACIFIC,Sebastes atrovirens,Sebastes miniatus,300,300,3.9561429268062023,127.78320351802074,122,157,174,215
+NORTHEAST_PACIFIC,Sebastes auriculatus,Cebidichthys violaceus,300,300,4.728067249986523,12.197535430533726,35,168,226,257
+NORTHEAST_PACIFIC,Sebastes atrovirens,Cebidichthys violaceus,300,300,9.872348742924387,47.045550629088794,59,134,151,167
+NORTHEAST_PACIFIC,Sebastes miniatus,Sebastes auriculatus,300,300,15.889231242549242,22.67687251229955,66,99,131,182
+NORTHEAST_PACIFIC,Sebastes atrovirens,Sebastes auriculatus,300,300,83.01613613627643,481.1029007123887,33,46,50,75

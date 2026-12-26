@@ -1,0 +1,93 @@
+
+===========================================================
+BLUEFIN COPERNICUS CHLOROPHYLL ENRICHMENT REPORT
+===========================================================
+
+Dataset:
+cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D
+
+Variable:
+CHL
+
+Resolution:
+4 km
+
+Unit:
+mg m-3
+
+-----------------------------------------------------------
+INPUT
+-----------------------------------------------------------
+
+Total valid enrichment targets:
+19147
+
+Eligible observations:
+18932
+
+Outside temporal coverage:
+215
+
+-----------------------------------------------------------
+PROCESSING
+-----------------------------------------------------------
+
+Requests scheduled this run:
+100
+
+Successful requests this run:
+91
+
+Missing requests this run:
+9
+
+Failed requests this run:
+0
+
+Total cached unique locations:
+160
+
+-----------------------------------------------------------
+CURRENT DATASET STATUS
+-----------------------------------------------------------
+
+Total output observations:
+19147
+
+Successful CHL observations:
+499
+
+Missing CHL observations:
+23
+
+API errors:
+0
+
+Not yet processed:
+18410
+
+Outside temporal coverage:
+215
+
+Current eligible-target coverage:
+2.64%
+
+-----------------------------------------------------------
+OUTPUT FILES
+-----------------------------------------------------------
+
+Checkpoint:
+E:\Bluefin\ml-pipeline\data\environmental_enrichment\copernicus_chlorophyll_checkpoint.csv
+
+Final dataset:
+E:\Bluefin\ml-pipeline\data\environmental_enrichment\copernicus_chlorophyll_enrichment.csv
+
+Summary:
+E:\Bluefin\ml-pipeline\data\environmental_enrichment\copernicus_chlorophyll_enrichment_summary.txt
+
+===========================================================
+NOTE:
+Coverage is calculated against all eligible observations.
+Unprocessed records are not counted as successful.
+Missing measurements are not imputed.
+===========================================================

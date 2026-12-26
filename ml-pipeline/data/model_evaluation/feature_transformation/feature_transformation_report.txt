@@ -1,0 +1,40 @@
+BLUEFIN FEATURE TRANSFORMATION EXPERIMENT
+=================================================================
+
+Total observations: 171
+Geographic groups: 62
+Validation folds: 5
+
+Species distribution:
+scientific_name
+Thunnus albacares       83
+Katsuwonus pelamis      77
+Sardinella longiceps    11
+
+Feature transformation comparison:
+           experiment  accuracy_mean  accuracy_std  balanced_accuracy_mean  balanced_accuracy_std  macro_f1_mean  macro_f1_std
+      Log Chlorophyll       0.454264      0.176043                0.436487               0.167059       0.347838      0.172432
+         Raw Features       0.454264      0.176043                0.436487               0.167059       0.347838      0.172432
+Standardized Features       0.454264      0.176043                0.436487               0.167059       0.347838      0.172432
+
+Best experiment:
+Log Chlorophyll
+Best mean macro F1: 0.3478
+
+IMPORTANT LIMITATIONS:
+
+1. The experiment uses only three observed fish species.
+
+2. The dataset contains presence-only observations.
+
+3. Geographic generalization is evaluated using grouped folds.
+
+4. The minority species has only 11 observations.
+
+5. Feature transformations cannot replace additional environmental data.
+
+6. Standardization generally does not change Random Forest tree
+   splits because tree models are largely insensitive to monotonic
+   feature scaling.
+
+7. The best result is exploratory and requires further validation.

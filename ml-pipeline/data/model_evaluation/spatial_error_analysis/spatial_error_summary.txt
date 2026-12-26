@@ -1,0 +1,40 @@
+BLUEFIN SPATIAL ERROR ANALYSIS
+============================================================
+Total predictions: 171
+Correct predictions: 76
+Incorrect predictions: 95
+Overall accuracy: 0.4444
+
+FOLD-WISE RESULTS
+ fold  total_observations  correct_predictions  incorrect_predictions  accuracy  error_rate
+    1                  14                    7                      7  0.500000    0.500000
+    2                  52                   28                     24  0.538462    0.461538
+    3                  36                   14                     22  0.388889    0.611111
+    4                  29                   15                     14  0.517241    0.482759
+    5                  40                   12                     28  0.300000    0.700000
+
+SPECIES-WISE RESULTS
+             species  total_observations  correct_predictions  incorrect_predictions  accuracy  error_rate
+  Katsuwonus pelamis                  77                   21                     56  0.272727    0.727273
+Sardinella longiceps                  11                    4                      7  0.363636    0.636364
+   Thunnus albacares                  83                   51                     32  0.614458    0.385542
+
+MISCLASSIFICATION PATTERNS
+      actual_species    predicted_species  error_count
+  Katsuwonus pelamis    Thunnus albacares           50
+   Thunnus albacares   Katsuwonus pelamis           31
+  Katsuwonus pelamis Sardinella longiceps            6
+Sardinella longiceps    Thunnus albacares            5
+Sardinella longiceps   Katsuwonus pelamis            2
+   Thunnus albacares Sardinella longiceps            1
+
+CLASSIFICATION REPORT
+                      precision    recall  f1-score   support
+
+  Katsuwonus pelamis       0.39      0.27      0.32        77
+Sardinella longiceps       0.36      0.36      0.36        11
+   Thunnus albacares       0.48      0.61      0.54        83
+
+            accuracy                           0.44       171
+           macro avg       0.41      0.42      0.41       171
+        weighted avg       0.43      0.44      0.43       171

@@ -1,0 +1,9 @@
+                      precision    recall  f1-score   support
+
+  Katsuwonus pelamis       0.39      0.27      0.32        77
+Sardinella longiceps       0.36      0.36      0.36        11
+   Thunnus albacares       0.48      0.61      0.54        83
+
+            accuracy                           0.44       171
+           macro avg       0.41      0.42      0.41       171
+        weighted avg       0.43      0.44      0.43       171

@@ -1,0 +1,86 @@
+
+===========================================================
+BLUEFIN COPERNICUS CHLOROPHYLL-A COVERAGE REPORT
+===========================================================
+
+Dataset:
+cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D
+
+Variable:
+CHL
+
+Grid Resolution:
+4 km
+
+Unit:
+mg m-3
+
+Temporal Coverage:
+1997-09-06 to 2026-12-15
+
+-----------------------------------------------------------
+INPUT DATA
+-----------------------------------------------------------
+
+Total valid enrichment targets:
+19147
+
+Before temporal coverage:
+215
+
+After temporal coverage:
+0
+
+Eligible observations:
+18932
+
+-----------------------------------------------------------
+SAMPLE TEST
+-----------------------------------------------------------
+
+Total sampled:
+60
+
+Successful retrievals:
+53
+
+Missing grid values:
+7
+
+No data returned:
+0
+
+API errors:
+0
+
+Variable errors:
+0
+
+Invalid non-positive values:
+0
+
+-----------------------------------------------------------
+CHLOROPHYLL COVERAGE
+-----------------------------------------------------------
+
+Sample coverage:
+88.33%
+
+-----------------------------------------------------------
+IMPORTANT
+-----------------------------------------------------------
+
+This percentage represents only the tested sample.
+
+It must not be treated as the coverage percentage
+of all eligible observations.
+
+No missing values were imputed.
+
+-----------------------------------------------------------
+OUTPUT
+-----------------------------------------------------------
+
+E:\Bluefin\ml-pipeline\evaluation\environmental_source_test\copernicus_chlorophyll_coverage_test.csv
+
+===========================================================

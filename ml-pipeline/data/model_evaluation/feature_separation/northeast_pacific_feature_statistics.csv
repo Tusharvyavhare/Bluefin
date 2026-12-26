@@ -1,0 +1,7 @@
+,latitude,latitude,latitude,latitude,longitude,longitude,longitude,longitude,depth_m,depth_m,depth_m,depth_m,observation_month,observation_month,observation_month,observation_month,sea_surface_temperature,sea_surface_temperature,sea_surface_temperature,sea_surface_temperature,chlorophyll_a,chlorophyll_a,chlorophyll_a,chlorophyll_a
+,count,mean,median,std,count,mean,median,std,count,mean,median,std,count,mean,median,std,count,mean,median,std,count,mean,median,std
+scientific_name,,,,,,,,,,,,,,,,,,,,,,,,
+Cebidichthys violaceus,300,36.926,36.638,1.304,300,-122.048,-121.942,0.702,0,,,,300,5.14,4.0,3.458,0,,,,136,3.204,1.777,4.026
+Sebastes atrovirens,300,35.926,36.566,1.303,300,-121.211,-121.898,1.437,29,9.284,8.5,4.36,300,6.407,6.0,3.272,0,,,,51,1.14,0.692,1.441
+Sebastes auriculatus,300,41.044,37.87,6.303,300,-121.846,-122.387,2.253,19,20.426,20.12,3.514,300,6.363,7.0,2.704,0,,,,60,2.408,1.409,2.071
+Sebastes miniatus,300,36.185,35.251,4.637,300,-120.395,-120.868,2.95,24,8.956,8.5,4.688,300,6.26,6.0,2.862,0,,,,55,1.36,0.83,1.302

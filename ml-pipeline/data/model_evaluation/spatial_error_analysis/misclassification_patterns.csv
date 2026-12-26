@@ -1,0 +1,7 @@
+actual_species,predicted_species,error_count
+Katsuwonus pelamis,Thunnus albacares,50
+Thunnus albacares,Katsuwonus pelamis,31
+Katsuwonus pelamis,Sardinella longiceps,6
+Sardinella longiceps,Thunnus albacares,5
+Sardinella longiceps,Katsuwonus pelamis,2
+Thunnus albacares,Sardinella longiceps,1

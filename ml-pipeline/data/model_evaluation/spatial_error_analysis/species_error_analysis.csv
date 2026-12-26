@@ -1,0 +1,4 @@
+species,total_observations,correct_predictions,incorrect_predictions,accuracy,error_rate
+Katsuwonus pelamis,77,21,56,0.2727272727272727,0.7272727272727273
+Sardinella longiceps,11,4,7,0.36363636363636365,0.6363636363636364
+Thunnus albacares,83,51,32,0.6144578313253012,0.3855421686746988

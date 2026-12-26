@@ -1,0 +1,21 @@
+actual_species,predicted_species,error_count,actual_cells_res3,predicted_cells_res3,common_cells_res3,jaccard_res3,actual_cells_res4,predicted_cells_res4,common_cells_res4,jaccard_res4,actual_cells_res5,predicted_cells_res5,common_cells_res5,jaccard_res5
+Sebastes helvomaculatus,Citharichthys sordidus,247,13,28,5,0.1389,18,54,5,0.0746,27,94,4,0.0342
+Urophycis chuss,Myoxocephalus octodecemspinosus,211,28,29,17,0.425,55,51,27,0.3418,82,83,28,0.2044
+Sebastes melanops,Sebastes nebulosus,139,38,27,20,0.4444,60,40,25,0.3333,84,58,30,0.2679
+Sebastes atrovirens,Cebidichthys violaceus,111,10,14,5,0.2632,20,24,6,0.1579,27,47,8,0.1212
+Hypsypops rubicundus,Sebastes miniatus,96,8,26,5,0.1724,16,52,11,0.193,26,88,16,0.1633
+Nemipterus furcosus,Lethrinus lentjan,88,39,86,18,0.1682,50,106,23,0.1729,56,126,19,0.1166
+Clupea harengus,Salmo trutta,84,35,74,1,0.0093,78,91,0,0.0,91,98,0,0.0
+Gadus morhua,Hippoglossoides platessoides,83,33,26,22,0.5946,69,55,42,0.5122,86,73,57,0.5588
+Phaeoptyx conklini,Scarus iseri,82,33,44,19,0.3276,38,68,14,0.1522,48,100,14,0.1045
+Anarrhichthys ocellatus,Sebastes nebulosus,81,28,27,13,0.3095,50,40,17,0.2329,69,58,20,0.1869
+Serranus scriba,Diplodus sargus,79,45,56,34,0.5075,68,81,38,0.3423,91,113,44,0.275
+Serranus scriba,Chromis chromis,79,45,48,32,0.5246,68,78,39,0.3645,91,93,46,0.3333
+Coris julis,Chromis chromis,79,35,48,30,0.566,50,78,36,0.3913,67,93,41,0.3445
+Citharichthys sordidus,Sebastes nebulosus,78,28,27,14,0.3415,54,40,15,0.1899,94,58,18,0.1343
+Cynoscion arenarius,Ariopsis felis,77,34,30,24,0.6,66,62,38,0.4222,116,114,47,0.2568
+Hippoglossoides platessoides,Melanogrammus aeglefinus,76,26,31,25,0.7812,55,71,51,0.68,73,78,58,0.6237
+Chromis chromis,Serranus scriba,73,48,45,32,0.5246,78,68,39,0.3645,93,91,46,0.3333
+Plectropomus leopardus,Chlorurus microrhinos,72,44,60,20,0.2381,53,80,24,0.2202,73,105,31,0.2109
+Abudefduf bengalensis,Plectropomus leopardus,72,57,44,16,0.1882,66,53,14,0.1333,77,73,12,0.087
+Melichthys niger,Scarus iseri,70,64,44,17,0.1868,83,68,17,0.1269,102,100,21,0.116

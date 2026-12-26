@@ -1,0 +1,39 @@
+BLUEFIN ENVIRONMENTAL FEATURE OVERLAP ANALYSIS
+=================================================================
+
+Total observations: 171
+
+Species distribution:
+scientific_name
+Thunnus albacares       83
+Katsuwonus pelamis      77
+Sardinella longiceps    11
+
+Environmental statistics:
+                     sea_surface_temperature                                           chlorophyll_a                                                   
+                                       count       mean median       std    min    max         count      mean    median       std       min        max
+scientific_name                                                                                                                                        
+Katsuwonus pelamis                        77  26.142727  25.92  2.804020  18.45  31.00            77  0.543656  0.149666  1.625362  0.043573  13.207385
+Sardinella longiceps                      11  28.793636  29.12  1.184316  26.82  31.00            11  2.731755  2.494243  1.579446  0.450745   5.452907
+Thunnus albacares                         83  25.773373  26.27  3.697943  11.28  31.68            83  0.227700  0.152429  0.303218  0.044743   2.513882
+
+Feature correlation:
+                         sea_surface_temperature  chlorophyll_a
+sea_surface_temperature                 1.000000       0.202594
+chlorophyll_a                           0.202594       1.000000
+
+Species feature range overlap:
+           species_a            species_b                 feature  species_a_min  species_a_max  species_b_min  species_b_max  overlap_exists  overlap_width
+  Katsuwonus pelamis Sardinella longiceps sea_surface_temperature      18.450000      31.000000      26.820000      31.000000            True       4.180000
+  Katsuwonus pelamis Sardinella longiceps           chlorophyll_a       0.043573      13.207385       0.450745       5.452907            True       5.002162
+  Katsuwonus pelamis    Thunnus albacares sea_surface_temperature      18.450000      31.000000      11.280000      31.680000            True      12.550000
+  Katsuwonus pelamis    Thunnus albacares           chlorophyll_a       0.043573      13.207385       0.044743       2.513882            True       2.469139
+Sardinella longiceps    Thunnus albacares sea_surface_temperature      26.820000      31.000000      11.280000      31.680000            True       4.180000
+Sardinella longiceps    Thunnus albacares           chlorophyll_a       0.450745       5.452907       0.044743       2.513882            True       2.063137
+
+Standardized centroid distances:
+scientific_name       Katsuwonus pelamis  Sardinella longiceps  Thunnus albacares
+scientific_name                                                                  
+Katsuwonus pelamis              0.000000              1.855443           0.266145
+Sardinella longiceps            1.855443              0.000000           2.121566
+Thunnus albacares               0.266145              2.121566           0.000000

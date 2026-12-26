@@ -1,0 +1,35 @@
+BLUEFIN ENVIRONMENTAL SOURCE COVERAGE REPORT
+============================================================
+
+Total NOAA-eligible observations: 19117
+Observations before 1982: 30
+Sample size: 100
+Successful SST retrievals: 84
+Missing SST values: 16
+Outside temporal coverage: 0
+Other errors: 0
+SST sample coverage: 84.00%
+
+STATUS BREAKDOWN
+----------------------------------------
+SUCCESS: 84
+MISSING_VALUE: 16
+
+DATA SOURCE
+----------------------------------------
+Source: NOAA
+Dataset: NOAA OISST Version 2.1
+Resolution: 0.25 degree
+Temporal resolution: Daily
+Variable: sst
+Unit: degree_C
+
+TEMPORAL FILTER
+----------------------------------------
+Start date: 1982-01-01
+Pre-1982 observations are excluded from NOAA testing.
+
+NOTE
+This report represents only the selected sample.
+It does not represent complete dataset coverage.
+Missing values are not replaced with estimated values.

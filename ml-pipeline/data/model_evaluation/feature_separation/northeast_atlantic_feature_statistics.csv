@@ -1,0 +1,7 @@
+,latitude,latitude,latitude,latitude,longitude,longitude,longitude,longitude,depth_m,depth_m,depth_m,depth_m,observation_month,observation_month,observation_month,observation_month,sea_surface_temperature,sea_surface_temperature,sea_surface_temperature,sea_surface_temperature,chlorophyll_a,chlorophyll_a,chlorophyll_a,chlorophyll_a
+,count,mean,median,std,count,mean,median,std,count,mean,median,std,count,mean,median,std,count,mean,median,std,count,mean,median,std
+scientific_name,,,,,,,,,,,,,,,,,,,,,,,,
+Clupea harengus,300,54.606,54.727,2.711,300,6.334,5.386,3.813,209,23.581,20.0,15.149,300,1.0,1.0,0.0,0,,,,5,3.768,4.494,1.623
+Gadus morhua,300,57.203,57.238,2.1,300,6.702,8.814,6.624,286,37.774,31.5,21.069,300,1.0,1.0,0.0,0,,,,13,3.336,4.494,1.809
+Hippoglossoides platessoides,300,57.5,57.633,0.994,300,7.439,9.8,5.139,300,35.835,31.5,20.39,300,1.0,1.0,0.0,0,,,,16,2.352,0.865,1.954
+Merlangius merlangus,300,55.792,56.447,2.567,300,5.551,5.386,4.52,267,29.845,24.0,17.602,300,1.0,1.0,0.0,0,,,,3,0.686,0.596,0.155

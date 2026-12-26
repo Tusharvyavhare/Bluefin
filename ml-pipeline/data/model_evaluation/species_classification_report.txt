@@ -1,0 +1,13 @@
+BLUEFIN SPECIES CLASSIFICATION REPORT
+
+Selected baseline: Random Forest
+
+                      precision    recall  f1-score   support
+
+  Katsuwonus pelamis       0.63      0.58      0.61        77
+Sardinella longiceps       0.56      0.82      0.67        11
+   Thunnus albacares       0.69      0.70      0.69        83
+
+            accuracy                           0.65       171
+           macro avg       0.63      0.70      0.66       171
+        weighted avg       0.66      0.65      0.65       171

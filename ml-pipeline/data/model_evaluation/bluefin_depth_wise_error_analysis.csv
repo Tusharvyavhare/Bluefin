@@ -1,0 +1,6 @@
+depth_category,total_records,correct_records,accuracy_pct
+0-50m,3349,1670,49.87
+50-200m,2027,1257,62.01
+200-500m,101,90,89.11
+500-1000m,336,289,86.01
+1000m+,120,83,69.17

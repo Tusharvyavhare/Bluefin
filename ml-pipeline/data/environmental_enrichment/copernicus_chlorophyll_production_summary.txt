@@ -1,0 +1,60 @@
+
+========================================================================
+BLUEFIN PRODUCTION CHLOROPHYLL ENRICHMENT SUMMARY
+========================================================================
+
+Dataset: cmems_obs-oc_glo_bgc-plankton_my_l4-gapfree-multi-4km_P1D
+Version: 202611
+Variable: CHL
+Unit: mg m-3
+
+Spatial tile size: 5.0 degrees
+Batching: Adaptive consecutive active months
+
+Original observation rows: 19147
+
+Unique eligible targets: 11906
+
+Merged cache targets: 1316
+
+Valid cached CHL targets: 972
+
+Adaptive batches planned: 1648
+
+Successful batches this run: 2
+
+Failed batches this run: 0
+
+New valid values extracted this run: 627
+
+New missing grid values this run: 312
+
+Observation-level valid CHL rows: 1399
+
+Observation-level missing grid rows: 388
+
+Not processed rows: 17145
+
+Outside temporal coverage rows: 215
+
+Invalid coordinate rows: 0
+
+Eligible observation rows: 18932
+
+Valid coverage: 7.39%
+
+Execution time: 2.72 minutes
+
+Production checkpoint:
+E:\Bluefin\ml-pipeline\data\environmental_enrichment\copernicus_chlorophyll_production_checkpoint.csv
+
+Final enriched output:
+E:\Bluefin\ml-pipeline\data\environmental_enrichment\copernicus_chlorophyll_production_enriched.csv
+
+Summary:
+E:\Bluefin\ml-pipeline\data\environmental_enrichment\copernicus_chlorophyll_production_summary.txt
+
+Failed batches:
+E:\Bluefin\ml-pipeline\data\environmental_enrichment\copernicus_chlorophyll_production_failed_batches.csv
+
+========================================================================
